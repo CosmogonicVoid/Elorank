@@ -1,0 +1,1050 @@
+EloRank player data adapts The Fjelstul World Cup Database, copyright Joshua C. Fjelstul (2023), https://github.com/jfjelstul/worldcup, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/.
+Changes: editorial selection of men's players, grouping squad entries by original player ID, normalizing names and positions, deriving recorded tournament years and adding stable app IDs. The adapted roster is distributed under CC BY-SA 4.0. Each profile links its source. The UEFA entry is separately attributed in its profile. Portraits are original AI-generated abstract illustrations. Rankings reflect EloRank votes.
+Flag assets from flag-icons by Lipis and contributors. MIT license included in public/flags/LICENSE.txt.
+
+=== EloRank player photographs ===
+Lionel Messi
+Leo Messi Argentina v Egypt 7 July 2026-1.jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Zinedine Zidane
+Zinedine Zidane by Tasnim 03.jpg
+<a rel="nofollow" class="external text" href="https://www.tasnimnews.ir">Tasnim News Agency</a>
+<a rel="nofollow" class="external free" href="https://newsmedia.tasnimnews.ir/Tasnim/Uploaded/Image/1396/09/22/1396092209314019412768864.jpg">https://newsmedia.tasnimnews.ir/Tasnim/Uploaded/Image/1396/09/22/1396092209314019412768864.jpg</a>
+https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg
+https://creativecommons.org/licenses/by/4.0
+Resized and encoded as WebP
+
+Ronaldo
+051119SMcC0014.jpg
+Web Summit
+<a rel="nofollow" class="external free" href="https://www.flickr.com/photos/websummit/49020053207/">https://www.flickr.com/photos/websummit/49020053207/</a>
+https://commons.wikimedia.org/wiki/File:051119SMcC0014.jpg
+https://creativecommons.org/licenses/by/2.0
+Resized and encoded as WebP
+
+Ronaldinho
+Ronaldinho in 2019.jpg
+Marcos Corrêa/PR
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/palaciodoplanalto/48080825362/in/photolist-97SkVC-E283V7-MCBtZS-2gfJNgC-2gfJMTP-2gfJN9t-2gfJixz-2gfJiAf-2gfJro6-2gfJrKZ-2gfJitX-2gfJiHp-2gfJNpt-2gfJNtb-6GmYsY-2NhhB-83qjKt">Palácio do Planalto</a>
+https://commons.wikimedia.org/wiki/File:Ronaldinho_in_2019.jpg
+https://creativecommons.org/licenses/by/2.0
+Resized and encoded as WebP
+
+Paolo Maldini
+Paolo Maldini press conference in Tehran (cropped).jpg
+<a rel="nofollow" class="external text" href="https://www.tasnimnews.ir">Tasnim News Agency</a>
+<a rel="nofollow" class="external free" href="https://www.tasnimnews.ir/fa/media/1392/09/07/205558/%DA%A9%D9%86%D9%81%D8%B1%D8%A7%D9%86%D8%B3-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%88-%D9%85%DB%8C%D9%84%D8%A7%D9%86">https://www.tasnimnews.ir/fa/media/1392/09/07/205558/%DA%A9%D9%86%D9%81%D8%B1%D8%A7%D9%86%D8%B3-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%88-%D9%85%DB%8C%D9%84%D8%A7%D9%86</a>
+https://commons.wikimedia.org/wiki/File:Paolo_Maldini_press_conference_in_Tehran_(cropped).jpg
+https://creativecommons.org/licenses/by/4.0
+Resized and encoded as WebP
+
+Lothar Matthäus
+2019 Lothar Matthäus.jpg
+Steffen Prößdorf
+<span class="int-own-work">Self-photographed</span>
+https://commons.wikimedia.org/wiki/File:2019_Lothar_Matth%C3%A4us.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Marco van Basten
+Marco van Basten (ca 2006).jpg
+<a rel="nofollow" class="external free" href="http://www.postproduktie.nl">http://www.postproduktie.nl</a>
+This image has been <b>extracted</b> from another file
+https://commons.wikimedia.org/wiki/File:Marco_van_Basten_(ca_2006).jpg
+https://creativecommons.org/licenses/by/2.5
+Resized and encoded as WebP
+
+Ruud Gullit
+25th Laureus World Sports Awards - Ruud Gullit - 240422 131911 (cropped).jpg
+<a href="//commons.wikimedia.org/wiki/User:Barcex" title="User:Barcex">Barcex</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Ruud_Gullit_-_240422_131911_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Neymar
+Neymar Junior Brazil V Morocco 13 June 2026-40.jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Thierry Henry
+Thierry Henry (51649035951) (cropped).jpg
+<a rel="nofollow" class="external text" href="https://www.flickr.com/people/74711243@N06">Web Summit</a>
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/websummit/51649035951/">DG1_8737a</a>
+https://commons.wikimedia.org/wiki/File:Thierry_Henry_(51649035951)_(cropped).jpg
+https://creativecommons.org/licenses/by/2.0
+Resized and encoded as WebP
+
+Patrick Vieira
+Patrick Vieira NYCFC.JPG
+<a href="//commons.wikimedia.org/w/index.php?title=User:Stripedtiger71&amp;action=edit&amp;redlink=1" class="new" title="User:Stripedtiger71 (page does not exist)">Simon Heseltine</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Patrick_Vieira_NYCFC.JPG
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Lilian Thuram
+Lilian Thuram - Février 2013.jpg
+Matthieu Riegler, CC-by
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Lilian_Thuram_-_F%C3%A9vrier_2013.jpg
+https://creativecommons.org/licenses/by/3.0
+Resized and encoded as WebP
+
+Marcel Desailly
+25th Laureus World Sports Awards - Red Carpet - Marcel Desailly - 240422 192752-3 (cropped).jpg
+<a href="//commons.wikimedia.org/wiki/User:Barcex" title="User:Barcex">Barcex</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Marcel_Desailly_-_240422_192752-3_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Didier Deschamps
+Didier Deschamps France v Senegal 16 June 2026-519 (cropped).jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Didier_Deschamps_France_v_Senegal_16_June_2026-519_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Gianluigi Buffon
+Gianluigi Buffon (31784615942) (cropped).jpg
+<a rel="nofollow" class="external text" href="https://www.flickr.com/people/66463488@N06">Doha Stadium Plus Qatar</a> from Doha, Qatar
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/dohastadiumplusqatar/31784615942/">Gianluigi Buffon</a> (<a href="//commons.wikimedia.org/wiki/File:Gianluigi_Buffon_(31784615942).jpg" title="File:Gianluigi Buffon (31784615942).jpg">original photo</a>)
+https://commons.wikimedia.org/wiki/File:Gianluigi_Buffon_(31784615942)_(cropped).jpg
+https://creativecommons.org/licenses/by/2.0
+Resized and encoded as WebP
+
+Fabio Cannavaro
+Fabio Cannavaro - 2024 (cropped).jpg
+<a href="//commons.wikimedia.org/wiki/User:Mech867" title="User:Mech867">Mech867</a>
+This image has been <b>extracted</b> from another file
+https://commons.wikimedia.org/wiki/File:Fabio_Cannavaro_-_2024_(cropped).jpg
+https://creativecommons.org/licenses/by/4.0
+Resized and encoded as WebP
+
+Andrea Pirlo
+20150616 - Portugal - Italie - Genève - Andrea Pirlo (cropped).jpg
+Clément Bucco-Lechat
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Andrea_Pirlo_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Alessandro Nesta
+Alessandro Nesta as Miami FC Manager.jpg
+<a href="//commons.wikimedia.org/w/index.php?title=User:Joerudi&amp;action=edit&amp;redlink=1" class="new" title="User:Joerudi (page does not exist)">Joerudi</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Alessandro_Nesta_as_Miami_FC_Manager.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Francesco Totti
+Francesco Totti Vicario (crop).jpg
+<p>Photojournalist <b>Roberto Vicario</b>
+</p>
+<ul><li>derivative work: <a href="//commons.wikimedia.org/wiki/User:Clarus_The_Dogcow" title="User:Clarus The Dogcow">Clarus The Dogcow</a> (<a href="//commons.wikimedia.org/wiki/User_talk:Clarus_The_Dogcow" title="User talk:Clarus The Dogcow"><span class="signature-talk">talk</span></a>)</li></ul>
+<a href="//commons.wikimedia.org/wiki/File:Francesco_Totti_Vicario.JPG" title="File:Francesco Totti Vicario.JPG">Original uncropped version</a>
+https://commons.wikimedia.org/wiki/File:Francesco_Totti_Vicario_(crop).jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Alessandro Del Piero
+Alessandro Del Piero, New York NY 2015.jpg
+Retouched by <a href="//commons.wikimedia.org/wiki/User:Blackcat" title="User:Blackcat">Blackcat</a>
+<table class="layouttemplate" lang="en" dir="ltr" style="margin:.5em auto;width:100%;background:var(--background-color-neutral-subtle,#f8f8f8);border:2px solid var(--border-color-muted,#EEE);color: inherit;padding:5px">
+
+<tbody><tr>
+<td style="padding:5px"><div class="wpImageAnnotatorControl wpImageAnnotatorOff"><span typeof="mw:File"><a href="//commons.wikimedia.org/wiki/File:Applications-graphics.svg" class="mw-file-description"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Applications-graphics.svg/60px-Applications-graphics.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" decoding="async" loading="lazy" width="45" height="45" class="mw-file-element" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Applications-graphics.svg/120px-Applications-graphics.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x" data-file-width="48" data-file-height="48"></a></span></div>
+</td>
+<td style="width:100%">This  is a <i><b><span lang="en" dir="ltr"><a href="https://en.wikipedia.org/wiki/Image_editing" class="extiw" title="en:Image editing"><span lang="en" dir="ltr">retouched picture</span></a></span></b></i>, which means that it has been digitally altered from its original version. Modifications: <i>cropped</i>. The original can be viewed here: <b><a href="//commons.wikimedia.org/wiki/File:Save_the_Dream_event_in_Times_Square,_New_York_(28429257705).jpg" title="File:Save the Dream event in Times Square, New York (28429257705).jpg">Save the Dream event in Times Square, New York (28429257705).jpg</a>: <span class="mw-image-border" typeof="mw:File"><a href="//commons.wikimedia.org/wiki/File:Save_the_Dream_event_in_Times_Square,_New_York_(28429257705).jpg" class="mw-file-description"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Save_the_Dream_event_in_Times_Square%2C_New_York_%2828429257705%29.jpg/40px-Save_the_Dream_event_in_Times_Square%2C_New_York_%2828429257705%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" decoding="async" loading="lazy" width="23" height="16" class="mw-file-element" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Save_the_Dream_event_in_Times_Square%2C_New_York_%2828429257705%29.jpg/60px-Save_the_Dream_event_in_Times_Square%2C_New_York_%2828429257705%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x" data-file-width="4288" data-file-height="3024"></a></span></b>. Modifications made by <a href="//commons.wikimedia.org/wiki/User:Blackcat" title="User:Blackcat">Blackcat</a>.
+<p><span class="layouttemplateargs" style="display:none;speak:none;" title="template=Retouched+picture 1%3Dcropped 2%3DSave+the+Dream+event+in+Times+Square%2C+New+York+%2828429257705%29.jpg 3%3DBlackcat 4%3D 5%3D"> </span>
+</p>
+</td></tr></tbody></table>
+https://commons.wikimedia.org/wiki/File:Alessandro_Del_Piero,_New_York_NY_2015.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+Resized and encoded as WebP
+
+Roberto Baggio
+روبرتو باجو (cropped).jpg
+<a href="//commons.wikimedia.org/w/index.php?title=User:AbolfaZl0990&amp;action=edit&amp;redlink=1" class="new" title="User:AbolfaZl0990 (page does not exist)">AbolfaZl0990</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:%D8%B1%D9%88%D8%A8%D8%B1%D8%AA%D9%88_%D8%A8%D8%A7%D8%AC%D9%88_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Andrés Iniesta
+Andrés Iniesta Argentina v Spain 19 July 2026-034 (cropped).jpg
+Bryan Berlin
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Iker Casillas
+Iker Casillas 2.jpg
+<a rel="nofollow" class="external text" href="https://www.soccer.ru/users/zaycev-anton">Зайцев Антон</a>
+<a rel="nofollow" class="external text" href="https://www.soccer.ru/galery/1076031/photo/757460">soccer.ru</a>
+https://commons.wikimedia.org/wiki/File:Iker_Casillas_2.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Sergio Busquets
+Sergio Busquets 2018 (cropped).jpg
+Анна Нэсси
+<a rel="nofollow" class="external free" href="https://www.soccer.ru/galery/1053759/photo/730352">https://www.soccer.ru/galery/1053759/photo/730352</a>
+https://commons.wikimedia.org/wiki/File:Sergio_Busquets_2018_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Xabi Alonso
+Los Caminos del fútbol. Xabi Alonso (39666778464) (cropped).jpg
+<a rel="nofollow" class="external text" href="https://www.flickr.com/people/43860468@N02">DONOSTIA KULTURA</a>
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/donostiakultura/39666778464/">Los Caminos del fútbol. Xabi Alonso</a>
+https://commons.wikimedia.org/wiki/File:Los_Caminos_del_f%C3%BAtbol._Xabi_Alonso_(39666778464)_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/2.0
+Resized and encoded as WebP
+
+Fernando Torres
+Fernando Torres 2017.jpg
+cristina cifuentes
+<a rel="nofollow" class="external free" href="https://www.flickr.com/photos/42181172@N02/36944677491/">https://www.flickr.com/photos/42181172@N02/36944677491/</a>
+https://commons.wikimedia.org/wiki/File:Fernando_Torres_2017.jpg
+https://creativecommons.org/licenses/by/2.0
+Resized and encoded as WebP
+
+Luka Modrić
+Luka Modric Croatia v Portugal 2 July 2026-055.jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Toni Kroos
+Toni Kroos Real Madrid 2021.jpg
+<a rel="nofollow" class="external free" href="https://www.youtube.com/@realmadrid">https://www.youtube.com/@realmadrid</a>
+<bdi lang="en" dir="ltr"><a href="//commons.wikimedia.org/wiki/Commons:YouTube_files" title="Commons:YouTube files">YouTube</a>: <a rel="nofollow" class="external text" href="https://www.youtube.com/watch?v=n6i2E9xAVJE"><bdi lang="">https://www.youtube.com/watch?v=n6i2E9xAVJE</bdi></a> – View/save archived versions on <a rel="nofollow" class="external text" href="https://web.archive.org/web/*/https://www.youtube.com/watch?v=n6i2E9xAVJE">archive.org</a></bdi>
+https://commons.wikimedia.org/wiki/File:Toni_Kroos_Real_Madrid_2021.jpg
+https://creativecommons.org/licenses/by/3.0
+Resized and encoded as WebP
+
+Philipp Lahm
+Philipp Lahm auf der Berlinale 2024, Ausschnitt.jpg
+<bdi><a href="https://www.wikidata.org/wiki/Q110906093" class="extiw" title="d:Q110906093"><span title="Russian-Ukrainian photographer">Elena Ternovaja</span></a></bdi>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Philipp_Lahm_auf_der_Berlinale_2024,_Ausschnitt.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Manuel Neuer
+Manuel Neuer Ecuador v Germany 25 June 2026-148.jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Miroslav Klose
+2016209185719 2016-07-27 Champions for Charity - Sven - 1D X - 0149 - DV3P4742 mod.jpg
+Sven Mandel
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:2016209185719_2016-07-27_Champions_for_Charity_-_Sven_-_1D_X_-_0149_-_DV3P4742_mod.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Bastian Schweinsteiger
+Re-publica 23 - Tag 3 (52957826298) (cropped).jpg
+<a href="https://www.wikidata.org/wiki/Q115793723" class="extiw" title="d:Q115793723"><span title="German photographer">Anne Barth</span></a>  /  <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/36976328@N04/">re:publica</a>
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/36976328@N04/52957826298">re:publica 23 - Tag 3</a>
+https://commons.wikimedia.org/wiki/File:Re-publica_23_-_Tag_3_(52957826298)_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/2.0
+Resized and encoded as WebP
+
+Oliver Kahn
+2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3179 by Stepro.jpg
+Steffen Prößdorf
+<span class="int-own-work">Self-photographed</span>
+https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3179_by_Stepro.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Dennis Bergkamp
+Dennis Bergkamp 2014 (cropped).jpg
+<a href="//www.flickr.com/people/71835142@N08" class="extiw" title="flickruser:71835142@N08">Kieran Clarke</a>
+<a href="//commons.wikimedia.org/wiki/Flickr" class="mw-redirect" title="Flickr">Flickr</a>: <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/71835142@N08/12701687524">One Dennis Bergkamp</a>
+https://commons.wikimedia.org/wiki/File:Dennis_Bergkamp_2014_(cropped).jpg
+https://creativecommons.org/licenses/by/2.0
+Resized and encoded as WebP
+
+Arjen Robben
+Arjen Robben 2013.jpg
+Дмитрий Садовников
+<a rel="nofollow" class="external text" href="http://www.soccer.ru/gallery/62570">soccer.ru</a>
+https://commons.wikimedia.org/wiki/File:Arjen_Robben_2013.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Wesley Sneijder
+Wesley2012.JPG
+Football.ua
+<a rel="nofollow" class="external text" href="http://2012.football.ua/Default.aspx?menu_id=gallery&amp;id=681&amp;photo_id=43100">Football.ua</a>
+https://commons.wikimedia.org/wiki/File:Wesley2012.JPG
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Clarence Seedorf
+Clarence Seedorf 2021.jpg
+Кирилл Венедиктов
+<a rel="nofollow" class="external free" href="https://www.soccer.ru/galery/1287369/photo/932368">https://www.soccer.ru/galery/1287369/photo/932368</a>
+https://commons.wikimedia.org/wiki/File:Clarence_Seedorf_2021.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Robin van Persie
+Loco-Fener (10).jpg
+Елена Рыбакова
+<a rel="nofollow" class="external text" href="http://www.soccer.ru/galery/873837/photo/551729">soccer.ru</a>
+https://commons.wikimedia.org/wiki/File:Loco-Fener_(10).jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Luis Figo
+L. Figo 2017 (cropped).jpg
+<a href="//commons.wikimedia.org/wiki/User:Biso" title="User:Biso">Biser Todorov</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:L._Figo_2017_(cropped).jpg
+https://creativecommons.org/licenses/by/4.0
+Resized and encoded as WebP
+
+Eden Hazard
+Eden Hazard at Baku before 2019 UEFA Europe League Final.jpg
+Fars Media Corporation
+<a rel="nofollow" class="external free" href="https://www.farsnews.com/photo/13980307001244/%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D8%AA%DB%8C%D9%85-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A2%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D9%88-%DA%86%D9%84%D8%B3%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-">https://www.farsnews.com/photo/13980307001244/%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D8%AA%DB%8C%D9%85-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A2%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D9%88-%DA%86%D9%84%D8%B3%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-</a>
+https://commons.wikimedia.org/wiki/File:Eden_Hazard_at_Baku_before_2019_UEFA_Europe_League_Final.jpg
+https://creativecommons.org/licenses/by/4.0
+Resized and encoded as WebP
+
+Kevin De Bruyne
+Kevin De Bruyne USMNT v Belgium Mar 28 2026-64 (cropped).jpg
+<a href="//commons.wikimedia.org/wiki/User:Berlination" title="User:Berlination">Bryan Berlin</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Wayne Rooney
+Wayne-Rooney-2015-10-21.jpg
+Дмитрий Голубович
+<a rel="nofollow" class="external free" href="http://www.soccer.ru/galery/667228/photo/480232">http://www.soccer.ru/galery/667228/photo/480232</a>
+https://commons.wikimedia.org/wiki/File:Wayne-Rooney-2015-10-21.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+David Beckham
+David Beckham 2009.jpg
+<a rel="nofollow" class="external text" href="https://www.flickr.com/people/democraticalliance/">The Democratic Alliance</a>
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/democraticalliance/4725144347/">David Beckham</a>
+https://commons.wikimedia.org/wiki/File:David_Beckham_2009.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+Resized and encoded as WebP
+
+Steven Gerrard
+Steven Gerrard 2018.jpg
+Эдгар Брещанов
+<a rel="nofollow" class="external free" href="https://www.soccer.ru/galery/1076300/photo/757756">https://www.soccer.ru/galery/1076300/photo/757756</a>
+https://commons.wikimedia.org/wiki/File:Steven_Gerrard_2018.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Frank Lampard
+Frank Lampard 2019.jpg
+Fars Media Corporation
+<a rel="nofollow" class="external free" href="https://www.farsnews.com/photo/13980522001141/-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%DA%86%D9%84%D8%B3%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%B3%D9%88%D9%BE%D8%B1-%D8%AC%D8%A7%D9%85-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7">https://www.farsnews.com/photo/13980522001141/-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%DA%86%D9%84%D8%B3%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%B3%D9%88%D9%BE%D8%B1-%D8%AC%D8%A7%D9%85-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7</a>
+https://commons.wikimedia.org/wiki/File:Frank_Lampard_2019.jpg
+https://creativecommons.org/licenses/by/4.0
+Resized and encoded as WebP
+
+Paul Scholes
+P Scholes.jpg
+<a rel="nofollow" class="external text" href="https://www.flickr.com/people/jmage/">James Adams</a>
+<a rel="nofollow" class="external free" href="https://www.flickr.com/photos/jmage/2973851051/in/set-72157608386211837/">https://www.flickr.com/photos/jmage/2973851051/in/set-72157608386211837/</a>
+https://commons.wikimedia.org/wiki/File:P_Scholes.jpg
+https://creativecommons.org/licenses/by/2.0
+Resized and encoded as WebP
+
+Gary Lineker
+Gary Lineker (cropped).jpg
+<a rel="nofollow" class="external text" href="https://flickr.com/people/7221657@N02">Liton Ali</a>
+originally posted to <b><a href="//commons.wikimedia.org/wiki/Flickr" class="mw-redirect" title="Flickr">Flickr</a></b> as <a rel="nofollow" class="external text" href="https://flickr.com/photos/7221657@N02/4303613042">Danielle Lineker and Gary Lineker</a>
+https://commons.wikimedia.org/wiki/File:Gary_Lineker_(cropped).jpg
+https://creativecommons.org/licenses/by/2.0
+Resized and encoded as WebP
+
+Alan Shearer
+Alan Shearer 2008.jpg
+Originally <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/carltonreid/">carltonreid</a>; retouched by DFS454
+<table class="layouttemplate" lang="en" dir="ltr" style="margin:.5em auto;width:100%;background:var(--background-color-neutral-subtle,#f8f8f8);border:2px solid var(--border-color-muted,#EEE);color: inherit;padding:5px">
+
+<tbody><tr>
+<td style="padding:5px"><div class="wpImageAnnotatorControl wpImageAnnotatorOff"><span typeof="mw:File"><a href="//commons.wikimedia.org/wiki/File:Applications-graphics.svg" class="mw-file-description"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Applications-graphics.svg/60px-Applications-graphics.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" decoding="async" loading="lazy" width="45" height="45" class="mw-file-element" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Applications-graphics.svg/120px-Applications-graphics.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x" data-file-width="48" data-file-height="48"></a></span></div>
+</td>
+<td style="width:100%">This  is a <i><b><span lang="en" dir="ltr"><a href="https://en.wikipedia.org/wiki/Image_editing" class="extiw" title="en:Image editing"><span lang="en" dir="ltr">retouched picture</span></a></span></b></i>, which means that it has been digitally altered from its original version. Modifications: <i>cropped</i>. The original can be viewed here: <b><a href="//commons.wikimedia.org/wiki/File:Joe_Waugh,_Alan_Shearer_and_Richard_Hemington.jpg" title="File:Joe Waugh, Alan Shearer and Richard Hemington.jpg">Joe Waugh, Alan Shearer and Richard Hemington.jpg</a>: <span class="mw-image-border" typeof="mw:File"><a href="//commons.wikimedia.org/wiki/File:Joe_Waugh,_Alan_Shearer_and_Richard_Hemington.jpg" class="mw-file-description"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Joe_Waugh%2C_Alan_Shearer_and_Richard_Hemington.jpg/40px-Joe_Waugh%2C_Alan_Shearer_and_Richard_Hemington.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" decoding="async" loading="lazy" width="24" height="16" class="mw-file-element" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Joe_Waugh%2C_Alan_Shearer_and_Richard_Hemington.jpg/60px-Joe_Waugh%2C_Alan_Shearer_and_Richard_Hemington.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x" data-file-width="1024" data-file-height="682"></a></span></b>. Modifications made by <a href="//commons.wikimedia.org/w/index.php?title=User:DFS454&amp;action=edit&amp;redlink=1" class="new" title="User:DFS454 (page does not exist)">DFS454</a>.
+<p><span class="layouttemplateargs" style="display:none;speak:none;" title="template=Retouched+picture 1%3Dcropped 2%3DJoe+Waugh%2C+Alan+Shearer+and+Richard+Hemington.jpg 3%3DDFS454 4%3D 5%3D"> </span>
+</p>
+</td></tr></tbody></table>
+https://commons.wikimedia.org/wiki/File:Alan_Shearer_2008.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+Resized and encoded as WebP
+
+Michael Owen
+Michael Owen.jpg
+<a href="//commons.wikimedia.org/wiki/User:Dywseow" title="User:Dywseow">David Seow</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Michael_Owen.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Kenny Dalglish
+Kenny Dalglish 2009 Singapore.jpg
+<a rel="nofollow" class="external text" href="https://www.flickr.com/people/9033511@N05">Saw</a> from Singapore
+<p><a rel="nofollow" class="external text" href="https://www.flickr.com/photos/k1ngk0ng/3759295624/">Kenny Dalglish</a>
+</p>
+<ul><li>Uploaded by <a href="//commons.wikimedia.org/wiki/User:Kafuffle" title="User:Kafuffle">Kafuffle</a></li></ul>
+https://commons.wikimedia.org/wiki/File:Kenny_Dalglish_2009_Singapore.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+Resized and encoded as WebP
+
+Mario Kempes
+Mario Kempes Argentina v Spain 19 July 2026-036 (cropped).jpg
+Bryan Berlin
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Mario_Kempes_Argentina_v_Spain_19_July_2026-036_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Javier Zanetti
+Javier Adelmar Zanetti.jpg
+Давиденко Валерий
+<a rel="nofollow" class="external free" href="http://soccer.ru/gallery/17570">http://soccer.ru/gallery/17570</a>
+https://commons.wikimedia.org/wiki/File:Javier_Adelmar_Zanetti.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Ángel Di María
+NIG-ARG (5).jpg
+Кирилл Венедиктов
+<a rel="nofollow" class="external free" href="https://www.soccer.ru/galery/1055457/photo/733463">https://www.soccer.ru/galery/1055457/photo/733463</a>
+https://commons.wikimedia.org/wiki/File:NIG-ARG_(5).jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Sergio Agüero
+Agüero in 2018.jpg
+Кирилл Венедиктов
+<a rel="nofollow" class="external free" href="https://www.soccer.ru/galery/1055457/photo/733463">https://www.soccer.ru/galery/1055457/photo/733463</a>
+https://commons.wikimedia.org/wiki/File:Ag%C3%BCero_in_2018.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Luis Suárez
+Luis Suárez NE Revolution Inter Miami 7.9.25-053 (cropped).jpg
+<a href="//commons.wikimedia.org/wiki/User:Berlination" title="User:Berlination">Bryan Berlin</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Luis_Su%C3%A1rez_NE_Revolution_Inter_Miami_7.9.25-053_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Edinson Cavani
+Edinson Cavani 2018 (cropped).jpg
+Анна Нэсси
+<a rel="nofollow" class="external free" href="https://www.soccer.ru/galery/1056047/photo/734450">https://www.soccer.ru/galery/1056047/photo/734450</a>
+https://commons.wikimedia.org/wiki/File:Edinson_Cavani_2018_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Didier Drogba
+Didier Drogba (2019) (cropped).jpg
+<a href="//commons.wikimedia.org/wiki/User:Y.Leclercq" title="User:Y.Leclercq">Y.Leclercq©</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Didier_Drogba_(2019)_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Roger Milla
+Milla2008cropped.jpg
+<a href="//commons.wikimedia.org/wiki/User:Jmex60" class="mw-redirect" title="User:Jmex60">Jmex60</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Milla2008cropped.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Sadio Mané
+Sadio Mane France v Senegal 16 June 2026-450.jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Sadio_Mane_France_v_Senegal_16_June_2026-450.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Andriy Shevchenko
+Андрій Шевченко 2024 (cropped).png
+<a rel="nofollow" class="external text" href="http://mms.gov.ua">Mms.gov.ua</a>
+<a rel="nofollow" class="external free" href="https://mms.gov.ua/news/vitaiemo-andriia-shevchenka-z-obranniam-na-posadu-prezydenta-ukrainskoi-asotsiatsii-futbolu">https://mms.gov.ua/news/vitaiemo-andriia-shevchenka-z-obranniam-na-posadu-prezydenta-ukrainskoi-asotsiatsii-futbolu</a>
+https://commons.wikimedia.org/wiki/File:%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9_%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE_2024_(cropped).png
+https://creativecommons.org/licenses/by/4.0
+Resized and encoded as WebP
+
+Hristo Stoichkov
+Hristo stoichkov-2010.jpg
+<a href="//commons.wikimedia.org/wiki/User:Biso" title="User:Biso">Biso</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Hristo_stoichkov-2010.jpg
+https://creativecommons.org/licenses/by/3.0
+Resized and encoded as WebP
+
+Gheorghe Hagi
+Lansarea candidaturii Gabrielei Szabo pentru Camera Deputatilor, Voluntari - 04.05 (48) (14270956179) (cropped).jpg
+<a rel="nofollow" class="external text" href="https://www.flickr.com/people/104700454@N04">Partidul Social Democrat</a> from Romania
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/psdbiroupresa/14270956179/">Lansarea candidaturii Gabrielei Szabo pentru Camera Deputatilor, Voluntari - 04.05 (48)</a>
+https://commons.wikimedia.org/wiki/File:Lansarea_candidaturii_Gabrielei_Szabo_pentru_Camera_Deputatilor,_Voluntari_-_04.05_(48)_(14270956179)_(cropped).jpg
+https://creativecommons.org/licenses/by/2.0
+Resized and encoded as WebP
+
+Robert Lewandowski
+Robert Lewandowski NYCFC v Chicago 25 July 2026-383.jpg
+<a href="//commons.wikimedia.org/wiki/User:Berlination" title="User:Berlination">Bryan Berlin</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Zlatan Ibrahimović
+Zlatan Ibrahimović nyc.jpg
+<a href="//commons.wikimedia.org/wiki/User:Colleen_Sturtevant" title="User:Colleen Sturtevant">Colleen Sturtevant</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Zlatan_Ibrahimovi%C4%87_nyc.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Kylian Mbappé
+Kylian Mbappe France v Senegal 16 June 2026-391 (cropped).jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Harry Kane
+Harry Kane England v Ghana 23 June 2026-219 (cropped).jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-219_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Antoine Griezmann
+Antoine Griezmann (51100409504) (cropped).jpg
+<a rel="nofollow" class="external text" href="https://www.flickr.com/people/21829280@N02">Biser  Todorov</a> (<a href="//commons.wikimedia.org/wiki/User:Biso" title="User:Biso">User:Biso</a>) from Sofia, Bulgaria
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/21829280@N02/51100409504/">Antoine Griezmann</a>
+https://commons.wikimedia.org/wiki/File:Antoine_Griezmann_(51100409504)_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/2.0
+Resized and encoded as WebP
+
+Karim Benzema
+Karim Benzema during an interview in 2021 (2) (cropped).jpg
+Real Madrid YouTube channel
+<a rel="nofollow" class="external text" href="https://www.youtube.com/watch?v=sEAVODAhOeg&amp;feature=youtu.be">Fransa Milli Takımı, Real Madrid Kaptanlığı, Mbappe ile ilişkisi  Karim Benzema Özel Röportajı</a>
+https://commons.wikimedia.org/wiki/File:Karim_Benzema_during_an_interview_in_2021_(2)_(cropped).jpg
+https://creativecommons.org/licenses/by/3.0
+Resized and encoded as WebP
+
+Vinícius Júnior
+Vinícius Júnior Brazil V Morocco 13 June 2026-207 (cropped).jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Jude Bellingham
+Jude Bellingham England v Ghana 23 June 2026-061 (second cropped).jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-061_(second_cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Bukayo Saka
+Bukayo Saka England v Ghana 23 June 2026-057 (cropped).jpg
+Bryan Berlin
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Ghana_23_June_2026-057_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Son Heung-min
+BFA 2023 -2 Heung-Min Son (cropped).jpg
+<a href="//commons.wikimedia.org/w/index.php?title=User:Ujishadow&amp;action=edit&amp;redlink=1" class="new" title="User:Ujishadow (page does not exist)">Ujishadow</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:BFA_2023_-2_Heung-Min_Son_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Achraf Hakimi
+Achraf Hakimi Morocco v Norway 7 June 2026-16.jpg
+<a href="//commons.wikimedia.org/wiki/User:Berlination" title="User:Berlination">Bryan Berlin</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Achraf_Hakimi_Morocco_v_Norway_7_June_2026-16.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Yaya Touré
+Yaya Touré (cropped).jpg
+Puma
+<a rel="nofollow" class="external free" href="http://www.mynewsdesk.com/se/puma-nordic/images/puma_toure-216469">http://www.mynewsdesk.com/se/puma-nordic/images/puma_toure-216469</a>
+https://commons.wikimedia.org/wiki/File:Yaya_Tour%C3%A9_(cropped).jpg
+https://creativecommons.org/licenses/by/3.0
+Resized and encoded as WebP
+
+Park Ji-sung
+Park Ji-sung G20 Seoul Summit Ambassador (cropped).jpg
+<a rel="nofollow" class="external text" href="http://www.korea.net">Korea.net</a> / Korean Culture and Information Service (Photographer name)
+<a rel="nofollow" class="external free" href="https://www.flickr.com/photos/42438955@N05/4840348690/">https://www.flickr.com/photos/42438955@N05/4840348690/</a>
+https://commons.wikimedia.org/wiki/File:Park_Ji-sung_G20_Seoul_Summit_Ambassador_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/2.0
+Resized and encoded as WebP
+
+Keylor Navas
+Keylor Navas 2018 (cropped).jpg
+Антон Зайцев
+<a rel="nofollow" class="external text" href="https://www.soccer.ru/galery/1050902/photo/728405">soccer.ru</a>
+https://commons.wikimedia.org/wiki/File:Keylor_Navas_2018_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Tim Cahill
+Tim Cahill, New York Red Bulls vs CD FAS 2014.jpg
+<a rel="nofollow" class="external text" href="https://www.flickr.com/people/52437321@N00">billtnj</a>
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/starbro1/15241825476/">New York Red Bulls vs CD FAS</a>
+https://commons.wikimedia.org/wiki/File:Tim_Cahill,_New_York_Red_Bulls_vs_CD_FAS_2014.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+Resized and encoded as WebP
+
+James Rodríguez
+James al natural - Series, 02.jpg
+<a rel="nofollow" class="external text" href="https://www.youtube.com/channel/UCk56PY2Uznsivd9gkmCnwww/">Canal 10 Gold</a>
+<bdi lang="en" dir="ltr"><a href="//commons.wikimedia.org/wiki/Commons:YouTube_files" title="Commons:YouTube files">YouTube</a>: <a rel="nofollow" class="external text" href="https://www.youtube.com/watch?v=BSBaCIEN4mc"><bdi lang="">https://www.youtube.com/watch?v=BSBaCIEN4mc&amp;t=62s</bdi></a> – View/save archived versions on <a rel="nofollow" class="external text" href="https://web.archive.org/web/*/https://www.youtube.com/watch?v=BSBaCIEN4mc">archive.org</a></bdi>
+https://commons.wikimedia.org/wiki/File:James_al_natural_-_Series,_02.jpg
+https://creativecommons.org/licenses/by/3.0
+Resized and encoded as WebP
+
+Alexis Sánchez
+Alexis Sanchez Arsenal Vs Burnley (24736448805) (cropped) (cropped).jpg
+<a rel="nofollow" class="external text" href="https://www.flickr.com/people/109430286@N06">joshjdss</a>
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/109430286@N06/24736448805/">Arsenal Vs Burnley</a>
+https://commons.wikimedia.org/wiki/File:Alexis_Sanchez_Arsenal_Vs_Burnley_(24736448805)_(cropped)_(cropped).jpg
+https://creativecommons.org/licenses/by/2.0
+Resized and encoded as WebP
+
+Arturo Vidal
+Chile VS. Australia (13) 2017-6-25 Arturo Vidal.jpg
+Дмитрий Садовников
+<a rel="nofollow" class="external text" href="https://www.soccer0010.com/galery/995228/photo/652473">soccer.ru</a>
+https://commons.wikimedia.org/wiki/File:Chile_VS._Australia_(13)_2017-6-25_Arturo_Vidal.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Erling Haaland
+Erling Haaland France v Norway 26 June 26-008.jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Erling_Haaland_France_v_Norway_26_June_26-008.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Lamine Yamal
+Lamine Yamal Argentina v Spain 19 July 2026-214 (new cropped).jpg
+Bryan Berlin
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-214_(new_cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Rodri
+Rodri France v Spain 7.24.26-096.jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Rodri_France_v_Spain_7.24.26-096.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Jamal Musiala
+Jamal Musiala Ecuador v Germany 25 June 2026-174 (cropped).jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Nico Williams
+Nico Williams Argentina v Spain 19 July 2026-196 (cropped).jpg
+Bryan Berlin
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Nico_Williams_Argentina_v_Spain_19_July_2026-196_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Dani Olmo
+Dani Olmo France v Spain 7.24.26-176 (cropped).jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Dani_Olmo_France_v_Spain_7.24.26-176_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Gianluigi Donnarumma
+Norway Italy - June 2025 B 33 - Gianluigi Donnarumma (close-up).jpg
+<a href="//commons.wikimedia.org/wiki/User:MichaelEmilio" title="User:MichaelEmilio">MichaelEmilio</a>
+This image has been <b>extracted</b> from another file
+https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_B_33_-_Gianluigi_Donnarumma_(close-up).jpg
+https://creativecommons.org/licenses/by/4.0
+Resized and encoded as WebP
+
+Pedri
+Pedri France v Spain 7.24.26-245.jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Pedri_France_v_Spain_7.24.26-245.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Ousmane Dembélé
+Ousmane Dembele France v Senegal 16 June 2026-341 (cropped).jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Ousmane_Dembele_France_v_Senegal_16_June_2026-341_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Désiré Doué
+Desire Doue France v Norway 26 June 26-032.jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Desire_Doue_France_v_Norway_26_June_26-032.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Declan Rice
+Declan Rice England v Ghana 23 June 2026-150 (cropped).jpg
+Bryan Berlin / WikiPortraits
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Declan_Rice_England_v_Ghana_23_June_2026-150_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Cristiano Ronaldo
+Cristiano Ronaldo.jpg
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/austinosuide/">AtilaTheHun</a> from Manchester, England
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/austinosuide/329077094/in/set-72157594431462939/">Flickr</a>
+https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo.jpg
+https://creativecommons.org/licenses/by/2.0
+Resized and encoded as WebP
+
+Pelé
+Pelé.jpg
+Ricardo Stuckert/PR
+This image has been <b>extracted</b> from another file
+https://commons.wikimedia.org/wiki/File:Pel%C3%A9.jpg
+https://creativecommons.org/licenses/by/3.0/br/deed.en
+Resized and encoded as WebP
+
+Diego Maradona
+DiegoMaradona.jpg
+Мысякин Александр
+<a rel="nofollow" class="external free" href="http://soccer.ru/gallery/14604">http://soccer.ru/gallery/14604</a>
+https://commons.wikimedia.org/wiki/File:DiegoMaradona.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Johan Cruyff
+Johan Cruijff (1974).jpg
+Rob Mieremet / Anefo
+<a rel="nofollow" class="external text" href="https://proxy.handle.net/10648/ad9327bc-d0b4-102d-bcf8-003048976d84">Nationaal Archief</a>
+https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Resized and encoded as WebP
+
+Franz Beckenbauer
+Franz Beckenbauer.jpg
+Елена Рыбакова
+<a rel="nofollow" class="external free" href="http://www.soccer.ru/gallery/3324">http://www.soccer.ru/gallery/3324</a>
+https://commons.wikimedia.org/wiki/File:Franz_Beckenbauer.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Eusébio
+Eusebio1972.jpg
+Rob Mieremet
+<a rel="nofollow" class="external text" href="http://proxy.handle.net/10648/abe5cd0c-d0b4-102d-bcf8-003048976d84">GaHetNa (Nationaal Archief NL)</a>
+https://commons.wikimedia.org/wiki/File:Eusebio1972.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Resized and encoded as WebP
+
+Gerd Müller
+Muller 1974.jpg
+<a href="//commons.wikimedia.org/wiki/Category:Bert_Verhoeff" title="Category:Bert Verhoeff">Bert Verhoeff</a> for <a href="//commons.wikimedia.org/wiki/Category:Anefo" title="Category:Anefo">Anefo</a>
+File:Muller, Beckenbauer en trainer Schon 1974.jpg
+https://commons.wikimedia.org/wiki/File:Muller_1974.jpg
+https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en
+Resized and encoded as WebP
+
+Michel Platini
+Michel Platini in Moscow.jpg
+Елена Рыбакова
+<a rel="nofollow" class="external free" href="http://www.soccer.ru/gallery/3347">http://www.soccer.ru/gallery/3347</a>
+https://commons.wikimedia.org/wiki/File:Michel_Platini_in_Moscow.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Ferenc Puskás
+Ferenc Puskás.jpg
+Anefo
+<a rel="nofollow" class="external free" href="http://proxy.handle.net/10648/abbde1a2-d0b4-102d-bcf8-003048976d84">http://proxy.handle.net/10648/abbde1a2-d0b4-102d-bcf8-003048976d84</a>
+https://commons.wikimedia.org/wiki/File:Ferenc_Pusk%C3%A1s.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Resized and encoded as WebP
+
+Lev Yashin
+Lev Yashin 1960.jpg
+Lindeboom, Henk / Anefo
+<a rel="nofollow" class="external text" href="https://proxy.handle.net/10648/a9aa3690-d0b4-102d-bcf8-003048976d84">Nationaal Archief Fotocollectie Anefo</a> 911-0966
+https://commons.wikimedia.org/wiki/File:Lev_Yashin_1960.jpg
+https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en
+Resized and encoded as WebP
+
+Bobby Charlton
+Bobby Charlton Portrait.jpg
+The Centre for School Design
+<a rel="nofollow" class="external free" href="https://www.flickr.com/photos/45299701@N06/5220918770">https://www.flickr.com/photos/45299701@N06/5220918770</a>
+https://commons.wikimedia.org/wiki/File:Bobby_Charlton_Portrait.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Resized and encoded as WebP
+
+Bobby Moore
+Bobby Moore 1969.jpg
+<a href="//commons.wikimedia.org/wiki/Category:Eric_Koch" title="Category:Eric Koch">Eric Koch</a> for <a href="//commons.wikimedia.org/wiki/Category:Anefo" title="Category:Anefo">Anefo</a>
+<a rel="nofollow" class="external free" href="http://proxy.handle.net/10648/ab804464-d0b4-102d-bcf8-003048976d84">http://proxy.handle.net/10648/ab804464-d0b4-102d-bcf8-003048976d84</a>
+https://commons.wikimedia.org/wiki/File:Bobby_Moore_1969.jpg
+https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en
+Resized and encoded as WebP
+
+Frank Rijkaard
+Frank Rijkaard aan de bal tijdens Ajax tegen Roda JC in Amsterdam, Bestanddeelnr 933-8407.jpg
+Bart Molendijk / Anefo
+<a rel="nofollow" class="external free" href="http://proxy.handle.net/10648/ad5aa4d2-d0b4-102d-bcf8-003048976d84">http://proxy.handle.net/10648/ad5aa4d2-d0b4-102d-bcf8-003048976d84</a>
+https://commons.wikimedia.org/wiki/File:Frank_Rijkaard_aan_de_bal_tijdens_Ajax_tegen_Roda_JC_in_Amsterdam,_Bestanddeelnr_933-8407.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Resized and encoded as WebP
+
+Romário
+Romário2004.jpg
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/45641903@N00/">zwynglio</a>
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/45641903@N00/354350325/">Flickr</a>
+https://commons.wikimedia.org/wiki/File:Rom%C3%A1rio2004.jpg
+https://creativecommons.org/licenses/by/2.0
+Resized and encoded as WebP
+
+Rivaldo
+Rivaldo (full version).jpg
+Laura Cortizo/Portal da Copa
+<a rel="nofollow" class="external free" href="http://www.copa2014.gov.br/pt-br/noticia/rivaldo-leva-a-taca-da-copa-do-mundo-ao-recife-cidade-onde-nasceu">http://www.copa2014.gov.br/pt-br/noticia/rivaldo-leva-a-taca-da-copa-do-mundo-ao-recife-cidade-onde-nasceu</a>
+https://commons.wikimedia.org/wiki/File:Rivaldo_(full_version).jpg
+https://creativecommons.org/licenses/by/3.0/br/deed.en
+Resized and encoded as WebP
+
+Roberto Carlos
+Roberto Carlos in Tehran.jpg
+<a rel="nofollow" class="external text" href="https://www.tasnimnews.ir">Tasnim News Agency</a>
+<a rel="nofollow" class="external free" href="https://www.tasnimnews.ir/fa/media/1394/06/06/842657/%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B3%D8%AA%D8%A7%D8%B1%DA%AF%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%AC%D9%87%D8%A7%D9%86">https://www.tasnimnews.ir/fa/media/1394/06/06/842657/دیدار-تیم-های-فوتبال-ستارگان-ایران-و-جهان</a>
+https://commons.wikimedia.org/wiki/File:Roberto_Carlos_in_Tehran.jpg
+https://creativecommons.org/licenses/by/4.0
+Resized and encoded as WebP
+
+Cafu
+Cafu.JPG
+<a rel="nofollow" class="external text" href="http://de.worldcupwiki.org/index.php/Benutzer:Florian_K">Florian K</a>
+<a rel="nofollow" class="external text" href="http://de.worldcupwiki.org/index.php/Bild:Cafu">beim Training in Weggis.JPG</a>
+https://commons.wikimedia.org/wiki/File:Cafu.JPG
+http://creativecommons.org/licenses/by-sa/3.0/
+Resized and encoded as WebP
+
+Zico
+Zico 2018.jpg
+<a href="//commons.wikimedia.org/w/index.php?title=User:Wiki0096&amp;action=edit&amp;redlink=1" class="new" title="User:Wiki0096 (page does not exist)">Wiki0096</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Zico_2018.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Sócrates
+Socrates (futebolista) participando do movimento político Diretas Já.jpg
+<a href="//commons.wikimedia.org/w/index.php?title=User:Oscarmadison&amp;action=edit&amp;redlink=1" class="new" title="User:Oscarmadison (page does not exist)">Jorge Henrique Singh</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Socrates_(futebolista)_participando_do_movimento_pol%C3%ADtico_Diretas_J%C3%A1.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Kaká
+Kaka.JPG
+<a rel="nofollow" class="external text" href="http://de.worldcupwiki.org/index.php/Benutzer:Florian_K">Florian K</a>
+<a rel="nofollow" class="external autonumber" href="http://de.worldcupwiki.org/index.php/Bild:Kaka_beim_Training_in_Weggis.JPG">[1]</a>
+https://commons.wikimedia.org/wiki/File:Kaka.JPG
+http://creativecommons.org/licenses/by-sa/3.0/
+Resized and encoded as WebP
+
+Franco Baresi
+Franco Baresi.JPG
+<a href="//commons.wikimedia.org/wiki/User:Mbx" title="User:Mbx">Mbx</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Franco_Baresi.JPG
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Dino Zoff
+Dino Zoff, 1970.jpg
+<b>Original: </b> <a href="//commons.wikimedia.org/wiki/Category:Eric_Koch" title="Category:Eric Koch">Eric Koch</a> for <a href="//commons.wikimedia.org/wiki/Category:Anefo" title="Category:Anefo">Anefo</a>  / <b>Derivative work: </b> <a href="//commons.wikimedia.org/w/index.php?title=User:Danyele&amp;action=edit&amp;redlink=1" class="new" title="User:Danyele (page does not exist)">Danyele</a>
+<a rel="nofollow" class="external text" href="https://proxy.handle.net/10648/ab87cdc4-d0b4-102d-bcf8-003048976d84">Nationaal Archief</a> (<a href="//commons.wikimedia.org/wiki/File:Zoff,_Juliano_en_Hamrin.jpg" title="File:Zoff, Juliano en Hamrin.jpg">original photo</a>)
+https://commons.wikimedia.org/wiki/File:Dino_Zoff,_1970.jpg
+https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en
+Resized and encoded as WebP
+
+Paolo Rossi
+Paolo Rossi (football) (cropped).jpg
+<a href="//commons.wikimedia.org/wiki/User:Christophe95" title="User:Christophe95">Christophe95</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Paolo_Rossi_(football)_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Xavi
+2012 2013 - 06 Xavi Hernández.jpg
+<a href="//commons.wikimedia.org/w/index.php?title=User:Castroquini&amp;action=edit&amp;redlink=1" class="new" title="User:Castroquini (page does not exist)">Castroquini</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:2012_2013_-_06_Xavi_Hern%C3%A1ndez.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Carles Puyol
+Carles Puyol - FC Barcelona.jpg
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/29840403@N05">Gerard Reyes</a>
+originally posted to <b><a href="//commons.wikimedia.org/wiki/Flickr" class="mw-redirect" title="Flickr">Flickr</a></b> as <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/29840403@N05/4343859112">Carles Puyol - FC Barcelona</a>
+https://commons.wikimedia.org/wiki/File:Carles_Puyol_-_FC_Barcelona.jpg
+https://creativecommons.org/licenses/by/2.0
+Resized and encoded as WebP
+
+Sergio Ramos
+Sergio Ramos García.jpg
+Майоров Владимир
+<a rel="nofollow" class="external free" href="http://soccer.ru/gallery/48609">http://soccer.ru/gallery/48609</a>
+https://commons.wikimedia.org/wiki/File:Sergio_Ramos_Garc%C3%ADa.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+David Villa
+David Villa - 02.jpg
+Carlos Delgado
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:David_Villa_-_02.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Thomas Müller
+Thomas Müller, Germany national football team (01).jpg
+<a href="//commons.wikimedia.org/wiki/User:Steindy" title="User:Steindy">Steindy</a> (<a href="//commons.wikimedia.org/wiki/User_talk:Steindy" title="User talk:Steindy"><span class="signature-talk">talk</span></a>) 14:25, 27 June 2011 (UTC)
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Thomas_M%C3%BCller,_Germany_national_football_team_(01).jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Karl-Heinz Rummenigge
+Karl-Heinz Rummenigge.jpg
+Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer toegang 2.24.01.01, bestanddeelnummer 932-2130
+<a rel="nofollow" class="external text" href="http://www.gahetna.nl/over-ons/open-data">Nationaal Archief Fotocollectie Anefo</a>
+https://commons.wikimedia.org/wiki/File:Karl-Heinz_Rummenigge.jpg
+https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en
+Resized and encoded as WebP
+
+Gabriel Batistuta
+Gabriel Batistuta en interview avec Florent Torchut.jpg
+<a href="//commons.wikimedia.org/w/index.php?title=User:Florent_Torchut&amp;action=edit&amp;redlink=1" class="new" title="User:Florent Torchut (page does not exist)">Florent Torchut</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Gabriel_Batistuta_en_interview_avec_Florent_Torchut.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Diego Forlán
+Diego Forlán 2012.jpg
+<p>Елена Рыбакова
+</p>
+<ul><li>changed work <a href="//commons.wikimedia.org/wiki/User:Amarhgil" title="User:Amarhgil">Amarhgil</a></li></ul>
+<a rel="nofollow" class="external free" href="http://soccer.ru/gallery/51739">http://soccer.ru/gallery/51739</a>
+https://commons.wikimedia.org/wiki/File:Diego_Forl%C3%A1n_2012.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Resized and encoded as WebP
+
+Samuel Eto’o
+Samuel etoo.JPG
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/hectorgarcia/">Hector Garcia</a>
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/hectorgarcia/75719485/in/set-1624168/">Camp Nou, F.C Barcelona vs Celta de Vigo. Final score: 2 - 0</a> (image cropped)
+https://commons.wikimedia.org/wiki/File:Samuel_etoo.JPG
+https://creativecommons.org/licenses/by-sa/2.0
+Resized and encoded as WebP
+
+Mohamed Salah
+Mohamed Salah.JPG
+<a href="//commons.wikimedia.org/w/index.php?title=User:Ultraslansi&amp;action=edit&amp;redlink=1" class="new" title="User:Ultraslansi (page does not exist)">Ultraslansi</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Mohamed_Salah.JPG
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Virgil van Dijk
+Virgil van Dijk 2015.jpg
+<a rel="nofollow" class="external text" href="https://www.flickr.com/people/63079600@N06">Brian Hargadon</a>
+<a rel="nofollow" class="external text" href="https://www.flickr.com/photos/celticphotos/19583461433/">IMG_8165</a>
+https://commons.wikimedia.org/wiki/File:Virgil_van_Dijk_2015.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+Resized and encoded as WebP
+
+Vitinha
+Vitinha (PSG).jpg
+<a href="//commons.wikimedia.org/wiki/User:Liondartois" title="User:Liondartois">Liondartois</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Vitinha_(PSG).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Raphinha
+Raphinha.jpg
+<a href="//commons.wikimedia.org/w/index.php?title=User:Rccousins&amp;action=edit&amp;redlink=1" class="new" title="User:Rccousins (page does not exist)">Rccousins</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Raphinha.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP
+
+Nuno Mendes
+Nuno Mendes USMNT v Portugal Mar 31 2026-205.jpg
+<a href="//commons.wikimedia.org/wiki/User:Berlination" title="User:Berlination">Bryan Berlin</a>
+<span class="int-own-work" lang="en">Own work</span>
+https://commons.wikimedia.org/wiki/File:Nuno_Mendes_USMNT_v_Portugal_Mar_31_2026-205.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Resized and encoded as WebP

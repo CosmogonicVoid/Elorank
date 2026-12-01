@@ -1,0 +1,2295 @@
+[
+  {
+    "id": "d4a07966-cfe2-5c17-859e-5b18760d5e11",
+    "source_id": "P-14758",
+    "name": "Lionel Messi",
+    "nationality": "Argentina",
+    "position": "FW",
+    "team": "Argentina",
+    "years": [
+      2006,
+      2010,
+      2014,
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014, 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/d4a07966-cfe2-5c17-859e-5b18760d5e11-bb965f8c035a94a7.webp",
+    "signature": "Short touches on the left foot carry him through a crowd."
+  },
+  {
+    "id": "3ac7ae57-0400-5ce9-8bff-367ee723e66d",
+    "source_id": "P-70442",
+    "name": "Cristiano Ronaldo",
+    "nationality": "Portugal",
+    "position": "FW",
+    "team": "Portugal",
+    "years": [
+      2006,
+      2010,
+      2014,
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014, 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/3ac7ae57-0400-5ce9-8bff-367ee723e66d-157947099f78bd04.webp",
+    "signature": "Starts his run to the far post before the cross leaves the boot."
+  },
+  {
+    "id": "fd693b6e-1935-5dc5-8d92-443d22754929",
+    "source_id": "P-38906",
+    "name": "Pelé",
+    "nationality": "Brazil",
+    "position": "FW",
+    "team": "Brazil",
+    "years": [
+      1958,
+      1962,
+      1966,
+      1970
+    ],
+    "detail": "Men’s World Cup squads · 1958, 1962, 1966, 1970",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/fd693b6e-1935-5dc5-8d92-443d22754929-80bec53d775136fe.webp",
+    "signature": "The first touch can set up a shot or lift the ball over a defender."
+  },
+  {
+    "id": "666c41cc-0622-5e46-bda0-816af0b69c3d",
+    "source_id": "P-80404",
+    "name": "Diego Maradona",
+    "nationality": "Argentina",
+    "position": "MF",
+    "team": "Argentina",
+    "years": [
+      1982,
+      1986,
+      1990,
+      1994
+    ],
+    "detail": "Men’s World Cup squads · 1982, 1986, 1990, 1994",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/666c41cc-0622-5e46-bda0-816af0b69c3d-ee4bc0157c0c21f6.webp",
+    "signature": "Changes direction without letting the ball leave his left foot."
+  },
+  {
+    "id": "dd23006c-3ec2-55d5-8dee-b54c9fc2baf7",
+    "source_id": "P-50564",
+    "name": "Johan Cruyff",
+    "nationality": "Netherlands",
+    "position": "MF",
+    "team": "Netherlands",
+    "years": [
+      1974
+    ],
+    "detail": "Men’s World Cup squads · 1974",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/dd23006c-3ec2-55d5-8dee-b54c9fc2baf7-69c292f05be6ae15.webp",
+    "signature": "Sells the cross and drags the ball behind his standing leg."
+  },
+  {
+    "id": "aaa59498-874c-5a23-8bc0-3342e4fd898d",
+    "source_id": "P-56430",
+    "name": "Zinedine Zidane",
+    "nationality": "France",
+    "position": "MF",
+    "team": "France",
+    "years": [
+      1998,
+      2002,
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002, 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/aaa59498-874c-5a23-8bc0-3342e4fd898d-39a0d29a6e3c3551.webp",
+    "signature": "A sole on the ball and a full turn to escape the press."
+  },
+  {
+    "id": "a7e0b830-441c-5db4-80bb-406651d01c52",
+    "source_id": "P-62722",
+    "name": "Ronaldo",
+    "nationality": "Brazil",
+    "position": "FW",
+    "team": "Brazil",
+    "years": [
+      1994,
+      1998,
+      2002,
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 1994, 1998, 2002, 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/a7e0b830-441c-5db4-80bb-406651d01c52-bc77c6d410811b82.webp",
+    "signature": "Stepovers at sprint speed, then a touch around the keeper."
+  },
+  {
+    "id": "701cb778-8c96-5a2d-9588-eb6e72184819",
+    "source_id": "P-57361",
+    "name": "Ronaldinho",
+    "nationality": "Brazil",
+    "position": "MF",
+    "team": "Brazil",
+    "years": [
+      2002,
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 2002, 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/701cb778-8c96-5a2d-9588-eb6e72184819-ef909dd505057ac4.webp",
+    "signature": "Looks one way and slips the pass through the other side."
+  },
+  {
+    "id": "232f9b4a-b1ba-57dd-abfe-e21771f1d506",
+    "source_id": "P-72864",
+    "name": "Franz Beckenbauer",
+    "nationality": "West Germany",
+    "position": "DF",
+    "team": "West Germany",
+    "years": [
+      1966,
+      1970,
+      1974
+    ],
+    "detail": "Men’s World Cup squads · 1966, 1970, 1974",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/232f9b4a-b1ba-57dd-abfe-e21771f1d506-4f6a02c5f6e61072.webp",
+    "signature": "Steps out from sweeper to start the attack himself."
+  },
+  {
+    "id": "acaeac77-91f4-5df1-86f1-ac57c7298d29",
+    "source_id": "P-43222",
+    "name": "Paolo Maldini",
+    "nationality": "Italy",
+    "position": "DF",
+    "team": "Italy",
+    "years": [
+      1990,
+      1994,
+      1998,
+      2002
+    ],
+    "detail": "Men’s World Cup squads · 1990, 1994, 1998, 2002",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/acaeac77-91f4-5df1-86f1-ac57c7298d29-8651e2b437d0b661.webp",
+    "signature": "Shows the winger outside and waits for the heavy touch."
+  },
+  {
+    "id": "bb00148b-e160-5a77-b5f2-c3f5a47afbbb",
+    "source_id": "P-74747",
+    "name": "Eusébio",
+    "nationality": "Portugal",
+    "position": "FW",
+    "team": "Portugal",
+    "years": [
+      1966
+    ],
+    "detail": "Men’s World Cup squads · 1966",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/bb00148b-e160-5a77-b5f2-c3f5a47afbbb-8d5221936b3c6d59.webp",
+    "signature": "Explosive strides through the middle and a fierce right-foot finish."
+  },
+  {
+    "id": "7186f95d-ad8c-5ccf-8ff9-d2fd808d892b",
+    "source_id": "P-72441",
+    "name": "Gerd Müller",
+    "nationality": "West Germany",
+    "position": "FW",
+    "team": "West Germany",
+    "years": [
+      1970,
+      1974
+    ],
+    "detail": "Men’s World Cup squads · 1970, 1974",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/7186f95d-ad8c-5ccf-8ff9-d2fd808d892b-bf2f1b1d0f7a9f6b.webp",
+    "signature": "Finds a half-yard of space inside a packed six-yard box."
+  },
+  {
+    "id": "b33b4ab9-be98-5776-b86a-ccb0f7707136",
+    "source_id": "P-46080",
+    "name": "Garrincha",
+    "nationality": "Brazil",
+    "position": "FW",
+    "team": "Brazil",
+    "years": [
+      1958,
+      1962,
+      1966
+    ],
+    "detail": "Men’s World Cup squads · 1958, 1962, 1966",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "/portraits/13.webp",
+    "signature": "Invites the full-back close before bursting down the outside."
+  },
+  {
+    "id": "25d056f3-8ff7-5d74-a330-fe21f55a05c9",
+    "source_id": "P-08939",
+    "name": "Michel Platini",
+    "nationality": "France",
+    "position": "MF",
+    "team": "France",
+    "years": [
+      1978,
+      1982,
+      1986
+    ],
+    "detail": "Men’s World Cup squads · 1978, 1982, 1986",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/25d056f3-8ff7-5d74-a330-fe21f55a05c9-a1a582e9e4f300ba.webp",
+    "signature": "Arrives from midfield just as the keeper loses sight of him."
+  },
+  {
+    "id": "4841525d-8fac-51e5-850f-8e536736e3a0",
+    "source_id": "P-12676",
+    "name": "Ferenc Puskás",
+    "nationality": "Hungary",
+    "position": "FW",
+    "team": "Hungary / Spain",
+    "years": [
+      1954,
+      1962
+    ],
+    "detail": "Men’s World Cup squads · Hungary (1954), Spain (1962)",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/4841525d-8fac-51e5-850f-8e536736e3a0-c7429727ac1686c1.webp",
+    "signature": "A drop of the shoulder opens the angle for his left foot."
+  },
+  {
+    "id": "f36940b5-c097-5c23-a8b1-e464c4e37727",
+    "source_id": "P-09317",
+    "name": "Lev Yashin",
+    "nationality": "Soviet Union",
+    "position": "GK",
+    "team": "Soviet Union",
+    "years": [
+      1958,
+      1962,
+      1966,
+      1970
+    ],
+    "detail": "Men’s World Cup squads · 1958, 1962, 1966, 1970",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/f36940b5-c097-5c23-a8b1-e464c4e37727-5a5f27e70d2633d4.webp",
+    "signature": "Commands the area and launches the counter with a throw."
+  },
+  {
+    "id": "6e376f33-516c-5051-8d00-523596af78ef",
+    "source_id": "P-08601",
+    "name": "Bobby Charlton",
+    "nationality": "England",
+    "position": "MF",
+    "team": "England",
+    "years": [
+      1958,
+      1962,
+      1966,
+      1970
+    ],
+    "detail": "Men’s World Cup squads · 1958, 1962, 1966, 1970",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/6e376f33-516c-5051-8d00-523596af78ef-567ea56e180f8a3a.webp",
+    "signature": "Drives forward and strikes from distance with either foot."
+  },
+  {
+    "id": "f44943f5-c231-5b60-ab4a-3f1bb2357978",
+    "source_id": "P-52816",
+    "name": "Bobby Moore",
+    "nationality": "England",
+    "position": "DF",
+    "team": "England",
+    "years": [
+      1962,
+      1966,
+      1970
+    ],
+    "detail": "Men’s World Cup squads · 1962, 1966, 1970",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/f44943f5-c231-5b60-ab4a-3f1bb2357978-d54ede0870c7f9ec.webp",
+    "signature": "Stays on his feet until he can take the ball cleanly."
+  },
+  {
+    "id": "23b607e5-ca8a-5df5-b60e-a1d61d2e6846",
+    "source_id": "P-49502",
+    "name": "Lothar Matthäus",
+    "nationality": "Germany",
+    "position": "DF",
+    "team": "Germany",
+    "years": [
+      1982,
+      1986,
+      1990,
+      1994,
+      1998
+    ],
+    "detail": "Men’s World Cup squads · 1982, 1986, 1990, 1994, 1998",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/23b607e5-ca8a-5df5-b60e-a1d61d2e6846-b1d12df753050b8d.webp",
+    "signature": "Carries from deep with the power to finish from distance."
+  },
+  {
+    "id": "d9367955-93c8-516d-a927-4d925abe7c77",
+    "source_id": "P-76874",
+    "name": "Marco van Basten",
+    "nationality": "Netherlands",
+    "position": "FW",
+    "team": "Netherlands",
+    "years": [
+      1990
+    ],
+    "detail": "Men’s World Cup squads · 1990",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/d9367955-93c8-516d-a927-4d925abe7c77-81344e3d208512bc.webp",
+    "signature": "Takes the high ball on the volley from an awkward angle."
+  },
+  {
+    "id": "c784121f-f744-57c1-9d1b-e6add8b13e5f",
+    "source_id": "P-32830",
+    "name": "Ruud Gullit",
+    "nationality": "Netherlands",
+    "position": "MF",
+    "team": "Netherlands",
+    "years": [
+      1990
+    ],
+    "detail": "Men’s World Cup squads · 1990",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/c784121f-f744-57c1-9d1b-e6add8b13e5f-a373e04aa1b412ae.webp",
+    "signature": "Attacks a cross with a centre-forward’s power from midfield."
+  },
+  {
+    "id": "99cb2e5e-ee1b-5095-ab90-924409050a87",
+    "source_id": "P-92391",
+    "name": "Frank Rijkaard",
+    "nationality": "Netherlands",
+    "position": "MF",
+    "team": "Netherlands",
+    "years": [
+      1990,
+      1994
+    ],
+    "detail": "Men’s World Cup squads · 1990, 1994",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/99cb2e5e-ee1b-5095-ab90-924409050a87-0bf9c0e9362bc93f.webp",
+    "signature": "Breaks up the attack and carries beyond the first press."
+  },
+  {
+    "id": "260dbd64-dc68-5439-bbbf-127b217e48f7",
+    "source_id": "P-61251",
+    "name": "Romário",
+    "nationality": "Brazil",
+    "position": "FW",
+    "team": "Brazil",
+    "years": [
+      1990,
+      1994
+    ],
+    "detail": "Men’s World Cup squads · 1990, 1994",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/260dbd64-dc68-5439-bbbf-127b217e48f7-3f3e37eb5284460e.webp",
+    "signature": "A toe-poke sends the shot away before the keeper sets."
+  },
+  {
+    "id": "5fc40605-fa17-5dcc-bddc-ba19245c26d4",
+    "source_id": "P-74261",
+    "name": "Rivaldo",
+    "nationality": "Brazil",
+    "position": "MF",
+    "team": "Brazil",
+    "years": [
+      1998,
+      2002
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/5fc40605-fa17-5dcc-bddc-ba19245c26d4-271681c0609d5e80.webp",
+    "signature": "Shapes to pass before unleashing a long-range left-foot shot."
+  },
+  {
+    "id": "11159b04-3e9c-51e8-90a5-2c8fca1a9c72",
+    "source_id": "P-85176",
+    "name": "Roberto Carlos",
+    "nationality": "Brazil",
+    "position": "DF",
+    "team": "Brazil",
+    "years": [
+      1998,
+      2002,
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002, 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/11159b04-3e9c-51e8-90a5-2c8fca1a9c72-0638a6525dee4abd.webp",
+    "signature": "A long run-up and a free kick that bends back toward goal."
+  },
+  {
+    "id": "49bab463-28b3-5a0d-9293-c060fa511b9d",
+    "source_id": "P-91718",
+    "name": "Cafu",
+    "nationality": "Brazil",
+    "position": "DF",
+    "team": "Brazil",
+    "years": [
+      1994,
+      1998,
+      2002,
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 1994, 1998, 2002, 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/49bab463-28b3-5a0d-9293-c060fa511b9d-734c4a3340942441.webp",
+    "signature": "Overlaps again to give the winger another passing lane."
+  },
+  {
+    "id": "d44cea6f-f9f7-5861-810c-28db0b3f2069",
+    "source_id": "P-37483",
+    "name": "Zico",
+    "nationality": "Brazil",
+    "position": "MF",
+    "team": "Brazil",
+    "years": [
+      1978,
+      1982,
+      1986
+    ],
+    "detail": "Men’s World Cup squads · 1978, 1982, 1986",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/d44cea6f-f9f7-5861-810c-28db0b3f2069-d1c20781f618e65b.webp",
+    "signature": "Lifts a free kick over the wall from a short run-up."
+  },
+  {
+    "id": "a9af170f-d08d-57e2-a2fb-4d6a7a45a62f",
+    "source_id": "P-78605",
+    "name": "Sócrates",
+    "nationality": "Brazil",
+    "position": "MF",
+    "team": "Brazil",
+    "years": [
+      1982,
+      1986
+    ],
+    "detail": "Men’s World Cup squads · 1982, 1986",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/a9af170f-d08d-57e2-a2fb-4d6a7a45a62f-eb93eacd49038837.webp",
+    "signature": "A backheel through traffic keeps the attack moving forward."
+  },
+  {
+    "id": "b30f5eb7-039b-5247-bb2c-b2ecebe89a7a",
+    "source_id": "P-58388",
+    "name": "Kaká",
+    "nationality": "Brazil",
+    "position": "MF",
+    "team": "Brazil",
+    "years": [
+      2002,
+      2006,
+      2010
+    ],
+    "detail": "Men’s World Cup squads · 2002, 2006, 2010",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/b30f5eb7-039b-5247-bb2c-b2ecebe89a7a-9d9a0a2ccb7fd962.webp",
+    "signature": "Long accelerating strides turn a break into a one-on-one."
+  },
+  {
+    "id": "3384b586-b3de-59d2-ae05-0f9389a13ba9",
+    "source_id": "P-87008",
+    "name": "Neymar",
+    "nationality": "Brazil",
+    "position": "FW",
+    "team": "Brazil",
+    "years": [
+      2014,
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2014, 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/3384b586-b3de-59d2-ae05-0f9389a13ba9-934f78d3c19a2343.webp",
+    "signature": "Pauses over the ball until the defender commits his weight."
+  },
+  {
+    "id": "c1d2ca34-77c8-5266-b0dd-465499051cd9",
+    "source_id": "P-51395",
+    "name": "Thierry Henry",
+    "nationality": "France",
+    "position": "FW",
+    "team": "France",
+    "years": [
+      1998,
+      2002,
+      2006,
+      2010
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002, 2006, 2010",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/c1d2ca34-77c8-5266-b0dd-465499051cd9-62caf061611d382e.webp",
+    "signature": "Drifts in from the left and opens his body to find the far corner."
+  },
+  {
+    "id": "d29bc7fc-1a33-5863-989f-2fb0682e411e",
+    "source_id": "P-96540",
+    "name": "Patrick Vieira",
+    "nationality": "France",
+    "position": "MF",
+    "team": "France",
+    "years": [
+      1998,
+      2002,
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002, 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/d29bc7fc-1a33-5863-989f-2fb0682e411e-0a56a5cc8fd6b632.webp",
+    "signature": "Wins the midfield duel and carries past the next challenge."
+  },
+  {
+    "id": "8d1fbe97-40bc-54a5-8480-a083f21e3e89",
+    "source_id": "P-56947",
+    "name": "Lilian Thuram",
+    "nationality": "France",
+    "position": "DF",
+    "team": "France",
+    "years": [
+      1998,
+      2002,
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002, 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/8d1fbe97-40bc-54a5-8480-a083f21e3e89-b5822fb4809c003f.webp",
+    "signature": "Matches the winger’s stride before stepping across his path."
+  },
+  {
+    "id": "0bdb5193-5769-5187-9574-c146b83958bf",
+    "source_id": "P-79380",
+    "name": "Marcel Desailly",
+    "nationality": "France",
+    "position": "DF",
+    "team": "France",
+    "years": [
+      1998,
+      2002
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/0bdb5193-5769-5187-9574-c146b83958bf-cd2e2067d9a47e6a.webp",
+    "signature": "Muscles the forward away from the ball before he can turn."
+  },
+  {
+    "id": "74d28178-c0cc-5878-9300-4f1529591ac1",
+    "source_id": "P-61954",
+    "name": "Didier Deschamps",
+    "nationality": "France",
+    "position": "MF",
+    "team": "France",
+    "years": [
+      1998
+    ],
+    "detail": "Men’s World Cup squads · 1998",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/74d28178-c0cc-5878-9300-4f1529591ac1-c74170908af66662.webp",
+    "signature": "Covers the ground that lets the playmaker take a risk."
+  },
+  {
+    "id": "572bc47a-a4fd-5354-9f31-05027111f0e3",
+    "source_id": "P-11392",
+    "name": "Gianluigi Buffon",
+    "nationality": "Italy",
+    "position": "GK",
+    "team": "Italy",
+    "years": [
+      1998,
+      2002,
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002, 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/572bc47a-a4fd-5354-9f31-05027111f0e3-a3f70cfb3c78a828.webp",
+    "signature": "Stays tall and makes the striker choose a side first."
+  },
+  {
+    "id": "8e4d06c1-a0ce-5da2-8109-f9b4342464d9",
+    "source_id": "P-88863",
+    "name": "Fabio Cannavaro",
+    "nationality": "Italy",
+    "position": "DF",
+    "team": "Italy",
+    "years": [
+      1998,
+      2002,
+      2006,
+      2010
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002, 2006, 2010",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/8e4d06c1-a0ce-5da2-8109-f9b4342464d9-c26ae1a4dca40c79.webp",
+    "signature": "Reads the flight early and beats taller forwards in the air."
+  },
+  {
+    "id": "aee6442e-d386-56c3-8b14-1fe2e62d2c36",
+    "source_id": "P-99537",
+    "name": "Andrea Pirlo",
+    "nationality": "Italy",
+    "position": "MF",
+    "team": "Italy",
+    "years": [
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/aee6442e-d386-56c3-8b14-1fe2e62d2c36-d6c3c52433c8d376.webp",
+    "signature": "From deep midfield, drops the pass behind the last defender."
+  },
+  {
+    "id": "006381b5-be74-5767-836d-1f3ceb2595d8",
+    "source_id": "P-55511",
+    "name": "Alessandro Nesta",
+    "nationality": "Italy",
+    "position": "DF",
+    "team": "Italy",
+    "years": [
+      1998,
+      2002,
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002, 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/006381b5-be74-5767-836d-1f3ceb2595d8-5deb255199740538.webp",
+    "signature": "Slides across the runner’s path and comes away with the ball."
+  },
+  {
+    "id": "ce25f330-b67d-5f5a-9610-c1030f9c7428",
+    "source_id": "P-42038",
+    "name": "Francesco Totti",
+    "nationality": "Italy",
+    "position": "FW",
+    "team": "Italy",
+    "years": [
+      2002,
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 2002, 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/ce25f330-b67d-5f5a-9610-c1030f9c7428-fc59b4aa554742bf.webp",
+    "signature": "Disguises the first-time pass or chips the advancing keeper."
+  },
+  {
+    "id": "4981597b-500b-5c49-aa64-73c2d6c0892e",
+    "source_id": "P-83836",
+    "name": "Alessandro Del Piero",
+    "nationality": "Italy",
+    "position": "FW",
+    "team": "Italy",
+    "years": [
+      1998,
+      2002,
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002, 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/4981597b-500b-5c49-aa64-73c2d6c0892e-40edd6aa29c76752.webp",
+    "signature": "Cuts inside from the left and curls toward the far top corner."
+  },
+  {
+    "id": "fdc4a837-83b1-52b8-bb47-6d715b34086b",
+    "source_id": "P-78756",
+    "name": "Roberto Baggio",
+    "nationality": "Italy",
+    "position": "FW",
+    "team": "Italy",
+    "years": [
+      1990,
+      1994,
+      1998
+    ],
+    "detail": "Men’s World Cup squads · 1990, 1994, 1998",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/fdc4a837-83b1-52b8-bb47-6d715b34086b-44e75f0e24bb78b5.webp",
+    "signature": "Glides behind the striker, ponytail trailing as he turns."
+  },
+  {
+    "id": "0cfe46c1-67a6-5ccb-97e4-a4e724e72e98",
+    "source_id": "P-42920",
+    "name": "Franco Baresi",
+    "nationality": "Italy",
+    "position": "DF",
+    "team": "Italy",
+    "years": [
+      1982,
+      1990,
+      1994
+    ],
+    "detail": "Men’s World Cup squads · 1982, 1990, 1994",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/0cfe46c1-67a6-5ccb-97e4-a4e724e72e98-36ad8d73ee39a0fb.webp",
+    "signature": "Steps up as the pass is played and takes the line with him."
+  },
+  {
+    "id": "c784dce3-c9b3-585b-943c-3e85c6899dd3",
+    "source_id": "P-48831",
+    "name": "Dino Zoff",
+    "nationality": "Italy",
+    "position": "GK",
+    "team": "Italy",
+    "years": [
+      1970,
+      1974,
+      1978,
+      1982
+    ],
+    "detail": "Men’s World Cup squads · 1970, 1974, 1978, 1982",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/c784dce3-c9b3-585b-943c-3e85c6899dd3-39622c659b45b956.webp",
+    "signature": "Sets early and gathers the shot without offering a rebound."
+  },
+  {
+    "id": "3a3c3741-dde2-5130-85a9-ee0869fff6f7",
+    "source_id": "P-91717",
+    "name": "Paolo Rossi",
+    "nationality": "Italy",
+    "position": "FW",
+    "team": "Italy",
+    "years": [
+      1978,
+      1982,
+      1986
+    ],
+    "detail": "Men’s World Cup squads · 1978, 1982, 1986",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/3a3c3741-dde2-5130-85a9-ee0869fff6f7-4fd3408ae838e406.webp",
+    "signature": "Makes his second run while defenders follow the first."
+  },
+  {
+    "id": "04227799-1b10-5510-a906-63a246edea98",
+    "source_id": "P-56330",
+    "name": "Andrés Iniesta",
+    "nationality": "Spain",
+    "position": "MF",
+    "team": "Spain",
+    "years": [
+      2006,
+      2010,
+      2014,
+      2018
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014, 2018",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/04227799-1b10-5510-a906-63a246edea98-b236920d7ee588e7.webp",
+    "signature": "A small sideways touch takes two opponents out of the move."
+  },
+  {
+    "id": "704c5389-7c93-52ec-bc02-7f0dbc444f7c",
+    "source_id": "P-29415",
+    "name": "Xavi",
+    "nationality": "Spain",
+    "position": "MF",
+    "team": "Spain",
+    "years": [
+      2002,
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2002, 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/704c5389-7c93-52ec-bc02-7f0dbc444f7c-308f0ad2bf2e8d68.webp",
+    "signature": "Checks both shoulders and changes the tempo in one touch."
+  },
+  {
+    "id": "35ef2968-c2f9-5edd-9034-46d2b3a28a1c",
+    "source_id": "P-51089",
+    "name": "Carles Puyol",
+    "nationality": "Spain",
+    "position": "DF",
+    "team": "Spain",
+    "years": [
+      2002,
+      2006,
+      2010
+    ],
+    "detail": "Men’s World Cup squads · 2002, 2006, 2010",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/35ef2968-c2f9-5edd-9034-46d2b3a28a1c-c428dba21f7a6ca5.webp",
+    "signature": "Throws himself across the shooting lane for the last block."
+  },
+  {
+    "id": "341383aa-7ec9-5690-84f1-b407ec3559c1",
+    "source_id": "P-89177",
+    "name": "Sergio Ramos",
+    "nationality": "Spain",
+    "position": "DF",
+    "team": "Spain",
+    "years": [
+      2006,
+      2010,
+      2014,
+      2018
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014, 2018",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/341383aa-7ec9-5690-84f1-b407ec3559c1-a11256c06d3edc7b.webp",
+    "signature": "Attacks the cross like a striker when his team needs a goal."
+  },
+  {
+    "id": "6c241c78-71cd-576e-9864-6ee730fca740",
+    "source_id": "P-61793",
+    "name": "Iker Casillas",
+    "nationality": "Spain",
+    "position": "GK",
+    "team": "Spain",
+    "years": [
+      2002,
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2002, 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/6c241c78-71cd-576e-9864-6ee730fca740-9fe3cc883deefa26.webp",
+    "signature": "A reflex save at close range rescues the defensive line."
+  },
+  {
+    "id": "9438605d-e24e-5c2d-945c-93a1f3d88b2d",
+    "source_id": "P-49097",
+    "name": "David Villa",
+    "nationality": "Spain",
+    "position": "FW",
+    "team": "Spain",
+    "years": [
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/9438605d-e24e-5c2d-945c-93a1f3d88b2d-174aa8f3bf3443d6.webp",
+    "signature": "Moves across the last defender and finishes with either foot."
+  },
+  {
+    "id": "fb39390b-b49c-5c19-ba72-75139659f9c6",
+    "source_id": "P-28010",
+    "name": "Sergio Busquets",
+    "nationality": "Spain",
+    "position": "MF",
+    "team": "Spain",
+    "years": [
+      2010,
+      2014,
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2010, 2014, 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/fb39390b-b49c-5c19-ba72-75139659f9c6-ea073e8e53de8b21.webp",
+    "signature": "A body feint in front of his own box opens a passing lane."
+  },
+  {
+    "id": "c53beec7-d47a-5e6b-b3ac-406e705ca267",
+    "source_id": "P-73924",
+    "name": "Xabi Alonso",
+    "nationality": "Spain",
+    "position": "MF",
+    "team": "Spain",
+    "years": [
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/c53beec7-d47a-5e6b-b3ac-406e705ca267-6cd6c9087586166a.webp",
+    "signature": "Switches play from touchline to touchline before pressure arrives."
+  },
+  {
+    "id": "115e33f9-db1f-5de3-8fd3-a06eb623c086",
+    "source_id": "P-71661",
+    "name": "Fernando Torres",
+    "nationality": "Spain",
+    "position": "FW",
+    "team": "Spain",
+    "years": [
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/115e33f9-db1f-5de3-8fd3-a06eb623c086-66b4fcc554fbcf5f.webp",
+    "signature": "Times the diagonal run between full-back and centre-back."
+  },
+  {
+    "id": "c98d7e6d-3462-5a65-b4b2-98dc808777da",
+    "source_id": "P-29491",
+    "name": "Luka Modrić",
+    "nationality": "Croatia",
+    "position": "MF",
+    "team": "Croatia",
+    "years": [
+      2006,
+      2014,
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2014, 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/c98d7e6d-3462-5a65-b4b2-98dc808777da-a3cddff778c6b9f0.webp",
+    "signature": "Bends an outside-of-the-boot pass around the defender."
+  },
+  {
+    "id": "757fe2c4-6a77-510e-bcf9-bf4f24da8bc9",
+    "source_id": "P-39356",
+    "name": "Toni Kroos",
+    "nationality": "Germany",
+    "position": "MF",
+    "team": "Germany",
+    "years": [
+      2010,
+      2014,
+      2018
+    ],
+    "detail": "Men’s World Cup squads · 2010, 2014, 2018",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/757fe2c4-6a77-510e-bcf9-bf4f24da8bc9-c57715c5e95c2c87.webp",
+    "signature": "Sends a switch of play straight onto the runner’s foot."
+  },
+  {
+    "id": "64dce334-a16c-51c4-8e8f-989d9d0b19b5",
+    "source_id": "P-18599",
+    "name": "Philipp Lahm",
+    "nationality": "Germany",
+    "position": "DF",
+    "team": "Germany",
+    "years": [
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/64dce334-a16c-51c4-8e8f-989d9d0b19b5-ca1e08231dfc88a9.webp",
+    "signature": "Steps inside from full-back to give midfield a passing angle."
+  },
+  {
+    "id": "70bee545-f9cf-566d-b0f0-d022a4559638",
+    "source_id": "P-19408",
+    "name": "Manuel Neuer",
+    "nationality": "Germany",
+    "position": "GK",
+    "team": "Germany",
+    "years": [
+      2010,
+      2014,
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2010, 2014, 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/70bee545-f9cf-566d-b0f0-d022a4559638-98b904cbbfa27cfb.webp",
+    "signature": "Races beyond his area to sweep up the through ball."
+  },
+  {
+    "id": "1123b217-7d13-5cab-b715-caead2788066",
+    "source_id": "P-27787",
+    "name": "Miroslav Klose",
+    "nationality": "Germany",
+    "position": "FW",
+    "team": "Germany",
+    "years": [
+      2002,
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2002, 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/1123b217-7d13-5cab-b715-caead2788066-2bd973c8b0fbfda3.webp",
+    "signature": "Meets the cross at the highest point of his jump."
+  },
+  {
+    "id": "c8258f6b-2553-5cdf-acca-f9c3f0c1ffa6",
+    "source_id": "P-28154",
+    "name": "Thomas Müller",
+    "nationality": "Germany",
+    "position": "MF",
+    "team": "Germany",
+    "years": [
+      2010,
+      2014,
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2010, 2014, 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/c8258f6b-2553-5cdf-acca-f9c3f0c1ffa6-4d9118cdc61e8732.webp",
+    "signature": "Drifts into the pocket everyone else leaves to watch the ball."
+  },
+  {
+    "id": "2b36b24e-6fe9-5659-b1bb-2e58f4f42e74",
+    "source_id": "P-43400",
+    "name": "Bastian Schweinsteiger",
+    "nationality": "Germany",
+    "position": "MF",
+    "team": "Germany",
+    "years": [
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/2b36b24e-6fe9-5659-b1bb-2e58f4f42e74-a5ff9db9297067f9.webp",
+    "signature": "Wins the second ball and sends the next attack through midfield."
+  },
+  {
+    "id": "acb0c538-1c29-5e17-8b41-165674519f4e",
+    "source_id": "P-59574",
+    "name": "Karl-Heinz Rummenigge",
+    "nationality": "West Germany",
+    "position": "FW",
+    "team": "West Germany",
+    "years": [
+      1978,
+      1982,
+      1986
+    ],
+    "detail": "Men’s World Cup squads · 1978, 1982, 1986",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/acb0c538-1c29-5e17-8b41-165674519f4e-e66968552b83faac.webp",
+    "signature": "Accelerates across the line and hits the finish in stride."
+  },
+  {
+    "id": "c3673da8-0519-58d0-b41e-f00cbd38345c",
+    "source_id": "P-33751",
+    "name": "Oliver Kahn",
+    "nationality": "Germany",
+    "position": "GK",
+    "team": "Germany",
+    "years": [
+      1994,
+      1998,
+      2002,
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 1994, 1998, 2002, 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/c3673da8-0519-58d0-b41e-f00cbd38345c-de7afb170c9099e9.webp",
+    "signature": "Closes the angle with an imposing two-handed block."
+  },
+  {
+    "id": "2212de91-6b6f-5305-ba62-efe90062aa6f",
+    "source_id": "P-22409",
+    "name": "Dennis Bergkamp",
+    "nationality": "Netherlands",
+    "position": "FW",
+    "team": "Netherlands",
+    "years": [
+      1994,
+      1998
+    ],
+    "detail": "Men’s World Cup squads · 1994, 1998",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/2212de91-6b6f-5305-ba62-efe90062aa6f-757a6dce0e935e28.webp",
+    "signature": "Kills a long pass dead and turns with the next touch."
+  },
+  {
+    "id": "42646f2c-4f1e-537c-97e2-507ebcc6023f",
+    "source_id": "P-23705",
+    "name": "Arjen Robben",
+    "nationality": "Netherlands",
+    "position": "FW",
+    "team": "Netherlands",
+    "years": [
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/42646f2c-4f1e-537c-97e2-507ebcc6023f-11b41e17100d519a.webp",
+    "signature": "Cuts in from the right onto the left foot everyone sees coming."
+  },
+  {
+    "id": "c018c75c-a9df-5a40-ab03-e7d87d3ce103",
+    "source_id": "P-51336",
+    "name": "Wesley Sneijder",
+    "nationality": "Netherlands",
+    "position": "MF",
+    "team": "Netherlands",
+    "years": [
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/c018c75c-a9df-5a40-ab03-e7d87d3ce103-a2c83e8a7fca6b37.webp",
+    "signature": "Finds the striker early with a pass off either foot."
+  },
+  {
+    "id": "d639c3e8-5849-55eb-9639-c3dcf5dd20e8",
+    "source_id": "P-88946",
+    "name": "Clarence Seedorf",
+    "nationality": "Netherlands",
+    "position": "MF",
+    "team": "Netherlands",
+    "years": [
+      1998
+    ],
+    "detail": "Men’s World Cup squads · 1998",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/d639c3e8-5849-55eb-9639-c3dcf5dd20e8-6e2b02abd2743e8a.webp",
+    "signature": "Shields the ball through pressure and drives out of midfield."
+  },
+  {
+    "id": "5eff44e0-4504-540b-8b9b-c110755451f0",
+    "source_id": "P-99934",
+    "name": "Robin van Persie",
+    "nationality": "Netherlands",
+    "position": "FW",
+    "team": "Netherlands",
+    "years": [
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/5eff44e0-4504-540b-8b9b-c110755451f0-28665b8a1bd598b5.webp",
+    "signature": "Meets the diagonal pass with a first-time left-foot volley."
+  },
+  {
+    "id": "6eaf77e7-c59e-5aa6-9e6d-524092343551",
+    "source_id": "P-57496",
+    "name": "Luis Figo",
+    "nationality": "Portugal",
+    "position": "MF",
+    "team": "Portugal",
+    "years": [
+      2002,
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 2002, 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/6eaf77e7-c59e-5aa6-9e6d-524092343551-3f8534bac385c98b.webp",
+    "signature": "Slows the full-back down, then bursts past to deliver."
+  },
+  {
+    "id": "3ff30868-16d0-5c32-8747-d2834fb71fc0",
+    "source_id": "P-72011",
+    "name": "Eden Hazard",
+    "nationality": "Belgium",
+    "position": "FW",
+    "team": "Belgium",
+    "years": [
+      2014,
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2014, 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/3ff30868-16d0-5c32-8747-d2834fb71fc0-f70f4b8a07957521.webp",
+    "signature": "Draws contact and emerges with his balance and the ball."
+  },
+  {
+    "id": "bbe20da4-7879-50bd-bff4-df715ac99b1e",
+    "source_id": "P-48955",
+    "name": "Kevin De Bruyne",
+    "nationality": "Belgium",
+    "position": "MF",
+    "team": "Belgium",
+    "years": [
+      2014,
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2014, 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/bbe20da4-7879-50bd-bff4-df715ac99b1e-131aa9bb2423b8a7.webp",
+    "signature": "Whips an early cross between the keeper and retreating defenders."
+  },
+  {
+    "id": "6d4f1ca3-f9b5-54b9-825f-6643a7cdb23d",
+    "source_id": "P-99967",
+    "name": "Wayne Rooney",
+    "nationality": "England",
+    "position": "FW",
+    "team": "England",
+    "years": [
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/6d4f1ca3-f9b5-54b9-825f-6643a7cdb23d-987a11d2348c5ee1.webp",
+    "signature": "Drops deep to win possession and arrives again to finish."
+  },
+  {
+    "id": "12c9c23e-9023-5566-a436-e5136d8cedf3",
+    "source_id": "P-81049",
+    "name": "David Beckham",
+    "nationality": "England",
+    "position": "MF",
+    "team": "England",
+    "years": [
+      1998,
+      2002,
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002, 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/12c9c23e-9023-5566-a436-e5136d8cedf3-f65c487ee4a154b7.webp",
+    "signature": "Bends the cross behind the back line before the striker arrives."
+  },
+  {
+    "id": "61896fc4-8b1b-5dba-a970-a8acb0be3909",
+    "source_id": "P-62157",
+    "name": "Steven Gerrard",
+    "nationality": "England",
+    "position": "MF",
+    "team": "England",
+    "years": [
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/61896fc4-8b1b-5dba-a970-a8acb0be3909-89ed11e40dfec306.webp",
+    "signature": "Drives onto a loose ball for a rising strike from distance."
+  },
+  {
+    "id": "ed00955e-0870-51a9-a399-3dad76fc0f0f",
+    "source_id": "P-65534",
+    "name": "Frank Lampard",
+    "nationality": "England",
+    "position": "MF",
+    "team": "England",
+    "years": [
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/ed00955e-0870-51a9-a399-3dad76fc0f0f-ea00f009805ce1eb.webp",
+    "signature": "Arrives late at the edge of the box for the cutback."
+  },
+  {
+    "id": "29169e97-6853-544c-9590-fa90f6d7c1fa",
+    "source_id": "P-63916",
+    "name": "Paul Scholes",
+    "nationality": "England",
+    "position": "MF",
+    "team": "England",
+    "years": [
+      1998,
+      2002
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/29169e97-6853-544c-9590-fa90f6d7c1fa-20d16295d1a239c6.webp",
+    "signature": "Switches play first time with a low, skidding diagonal."
+  },
+  {
+    "id": "d1d952cc-c865-558b-89ad-dcdca242eb20",
+    "source_id": "P-36651",
+    "name": "Gary Lineker",
+    "nationality": "England",
+    "position": "FW",
+    "team": "England",
+    "years": [
+      1986,
+      1990
+    ],
+    "detail": "Men’s World Cup squads · 1986, 1990",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/d1d952cc-c865-558b-89ad-dcdca242eb20-64f8fb3fa13c58cd.webp",
+    "signature": "Darts across the centre-back to finish with one touch."
+  },
+  {
+    "id": "f3d36d38-1f82-52db-95ea-815d786d6ca2",
+    "source_id": "P-63416",
+    "name": "Alan Shearer",
+    "nationality": "England",
+    "position": "FW",
+    "team": "England",
+    "years": [
+      1998
+    ],
+    "detail": "Men’s World Cup squads · 1998",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/f3d36d38-1f82-52db-95ea-815d786d6ca2-898b94aac5369ec6.webp",
+    "signature": "Holds off the defender and strikes through the ball with power."
+  },
+  {
+    "id": "2b2684ed-6a45-5e68-9d72-df378953c7d5",
+    "source_id": "P-51130",
+    "name": "Michael Owen",
+    "nationality": "England",
+    "position": "FW",
+    "team": "England",
+    "years": [
+      1998,
+      2002,
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002, 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/2b2684ed-6a45-5e68-9d72-df378953c7d5-be79d2b10fccfec1.webp",
+    "signature": "Bursts off the defender’s shoulder as the pass is played."
+  },
+  {
+    "id": "e582c276-e9ec-5f56-bed3-ee406d27ff0e",
+    "source_id": "P-68584",
+    "name": "Kenny Dalglish",
+    "nationality": "Scotland",
+    "position": "FW",
+    "team": "Scotland",
+    "years": [
+      1974,
+      1978,
+      1982
+    ],
+    "detail": "Men’s World Cup squads · 1974, 1978, 1982",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/e582c276-e9ec-5f56-bed3-ee406d27ff0e-feabdcf7c175025e.webp",
+    "signature": "Receives with his back to goal and releases the runner."
+  },
+  {
+    "id": "c9fcfbed-242a-5396-be23-e18105aee949",
+    "source_id": "P-84542",
+    "name": "Gabriel Batistuta",
+    "nationality": "Argentina",
+    "position": "FW",
+    "team": "Argentina",
+    "years": [
+      1994,
+      1998,
+      2002
+    ],
+    "detail": "Men’s World Cup squads · 1994, 1998, 2002",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/c9fcfbed-242a-5396-be23-e18105aee949-66dbf41e7cf0e211.webp",
+    "signature": "Shoots first time before the defence can close him down."
+  },
+  {
+    "id": "153bd06d-c24e-5976-a24f-73f00eb2edc7",
+    "source_id": "P-35082",
+    "name": "Mario Kempes",
+    "nationality": "Argentina",
+    "position": "FW",
+    "team": "Argentina",
+    "years": [
+      1974,
+      1978,
+      1982
+    ],
+    "detail": "Men’s World Cup squads · 1974, 1978, 1982",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/153bd06d-c24e-5976-a24f-73f00eb2edc7-20f094f7c56c7b48.webp",
+    "signature": "Carries the attack out of midfield with a surging left-foot run."
+  },
+  {
+    "id": "c8e41cbb-1989-5458-9095-586358d98612",
+    "source_id": "P-80376",
+    "name": "Daniel Passarella",
+    "nationality": "Argentina",
+    "position": "DF",
+    "team": "Argentina",
+    "years": [
+      1978,
+      1982,
+      1986
+    ],
+    "detail": "Men’s World Cup squads · 1978, 1982, 1986",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "/portraits/83.webp",
+    "signature": "Breaks from the back line to attack set pieces in the air."
+  },
+  {
+    "id": "55c1d5b5-5d4c-557d-80f9-50c6ce4d4893",
+    "source_id": "P-53716",
+    "name": "Javier Zanetti",
+    "nationality": "Argentina",
+    "position": "DF",
+    "team": "Argentina",
+    "years": [
+      1998,
+      2002
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/55c1d5b5-5d4c-557d-80f9-50c6ce4d4893-d5cfe38e14214ed4.webp",
+    "signature": "Carries up the flank under pressure without breaking stride."
+  },
+  {
+    "id": "1c211626-6034-503b-b5bb-173362fba889",
+    "source_id": "P-42113",
+    "name": "Ángel Di María",
+    "nationality": "Argentina",
+    "position": "FW",
+    "team": "Argentina",
+    "years": [
+      2010,
+      2014,
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2010, 2014, 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/1c211626-6034-503b-b5bb-173362fba889-2180cfea93089f46.webp",
+    "signature": "Uses the outside of his left boot to cross from a tight angle."
+  },
+  {
+    "id": "4204533f-bafc-5cd1-bb08-f83ea5c46c57",
+    "source_id": "P-36870",
+    "name": "Sergio Agüero",
+    "nationality": "Argentina",
+    "position": "FW",
+    "team": "Argentina",
+    "years": [
+      2010,
+      2014,
+      2018
+    ],
+    "detail": "Men’s World Cup squads · 2010, 2014, 2018",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/4204533f-bafc-5cd1-bb08-f83ea5c46c57-c01cdba209e663ed.webp",
+    "signature": "A sharp first touch creates a shot in a crowded box."
+  },
+  {
+    "id": "04dfc148-f5a4-54d0-8877-4bd41934e39c",
+    "source_id": "P-30486",
+    "name": "Luis Suárez",
+    "nationality": "Uruguay",
+    "position": "FW",
+    "team": "Uruguay",
+    "years": [
+      2010,
+      2014,
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2010, 2014, 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/04dfc148-f5a4-54d0-8877-4bd41934e39c-7ce2a21f2346cfc2.webp",
+    "signature": "Spins off the defender and finishes from improbable angles."
+  },
+  {
+    "id": "bb43644d-cd98-5050-b994-79dd307adaa5",
+    "source_id": "P-86087",
+    "name": "Diego Forlán",
+    "nationality": "Uruguay",
+    "position": "FW",
+    "team": "Uruguay",
+    "years": [
+      2002,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2002, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/bb43644d-cd98-5050-b994-79dd307adaa5-973264b0b915a5df.webp",
+    "signature": "Catches the ball cleanly from distance with either foot."
+  },
+  {
+    "id": "fab442ca-1430-5d26-b6ae-44142d30e328",
+    "source_id": "P-59138",
+    "name": "Edinson Cavani",
+    "nationality": "Uruguay",
+    "position": "FW",
+    "team": "Uruguay",
+    "years": [
+      2010,
+      2014,
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2010, 2014, 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/fab442ca-1430-5d26-b6ae-44142d30e328-0eb985aa14431e40.webp",
+    "signature": "Starts on the blind side and meets the cross in stride."
+  },
+  {
+    "id": "cb91f085-5f40-5a10-981e-08b321734e01",
+    "source_id": "P-61703",
+    "name": "Samuel Eto’o",
+    "nationality": "Cameroon",
+    "position": "FW",
+    "team": "Cameroon",
+    "years": [
+      1998,
+      2002,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 1998, 2002, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/cb91f085-5f40-5a10-981e-08b321734e01-137c982b7e8377eb.webp",
+    "signature": "Sprints across the centre-back to take his first touch toward goal."
+  },
+  {
+    "id": "c615f9bd-99a0-5994-887b-fe8972781c29",
+    "source_id": "P-99466",
+    "name": "Didier Drogba",
+    "nationality": "Ivory Coast",
+    "position": "FW",
+    "team": "Ivory Coast",
+    "years": [
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/c615f9bd-99a0-5994-887b-fe8972781c29-ca82645822eb1179.webp",
+    "signature": "Turns a clearance into an attack by holding off the centre-back."
+  },
+  {
+    "id": "7005b9d4-bfc4-569e-b897-ffcf384da5af",
+    "source_id": "P-58080",
+    "name": "Roger Milla",
+    "nationality": "Cameroon",
+    "position": "FW",
+    "team": "Cameroon",
+    "years": [
+      1982,
+      1990,
+      1994
+    ],
+    "detail": "Men’s World Cup squads · 1982, 1990, 1994",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/7005b9d4-bfc4-569e-b897-ffcf384da5af-3ce6d3ea46110f4b.webp",
+    "signature": "A burst in the box, then a dance at the corner flag."
+  },
+  {
+    "id": "0c17a5cd-4c68-5249-bc9f-e73402790e47",
+    "source_id": "P-75890",
+    "name": "Mohamed Salah",
+    "nationality": "Egypt",
+    "position": "FW",
+    "team": "Egypt",
+    "years": [
+      2018
+    ],
+    "detail": "Men’s World Cup squads · 2018",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/0c17a5cd-4c68-5249-bc9f-e73402790e47-d35b3b4cfddbdc6e.webp",
+    "signature": "Cuts in from the right and whips the ball across the keeper."
+  },
+  {
+    "id": "ec1398ba-b695-5f6b-aa5f-2a320984fcde",
+    "source_id": "P-79299",
+    "name": "Sadio Mané",
+    "nationality": "Senegal",
+    "position": "FW",
+    "team": "Senegal",
+    "years": [
+      2018
+    ],
+    "detail": "Men’s World Cup squads · 2018",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/ec1398ba-b695-5f6b-aa5f-2a320984fcde-7ae10b050cc28a4b.webp",
+    "signature": "Presses the first pass and attacks the gap the turnover creates."
+  },
+  {
+    "id": "2f5f24d4-4111-5500-b36a-b7097fdae9fb",
+    "source_id": "P-86650",
+    "name": "Andriy Shevchenko",
+    "nationality": "Ukraine",
+    "position": "FW",
+    "team": "Ukraine",
+    "years": [
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/2f5f24d4-4111-5500-b36a-b7097fdae9fb-5278c8b299f2f2e6.webp",
+    "signature": "Curves his run off the last defender and finishes in stride."
+  },
+  {
+    "id": "4dbbe710-8916-5ebd-83fd-aa5400139bb0",
+    "source_id": "P-81648",
+    "name": "Hristo Stoichkov",
+    "nationality": "Bulgaria",
+    "position": "FW",
+    "team": "Bulgaria",
+    "years": [
+      1994,
+      1998
+    ],
+    "detail": "Men’s World Cup squads · 1994, 1998",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/4dbbe710-8916-5ebd-83fd-aa5400139bb0-b1d8a9ca749740a4.webp",
+    "signature": "Drives diagonally from the flank onto a fierce left foot."
+  },
+  {
+    "id": "7b2a6893-2012-515d-a90b-c5881d57d1aa",
+    "source_id": "P-30739",
+    "name": "Gheorghe Hagi",
+    "nationality": "Romania",
+    "position": "MF",
+    "team": "Romania",
+    "years": [
+      1990,
+      1994,
+      1998
+    ],
+    "detail": "Men’s World Cup squads · 1990, 1994, 1998",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/7b2a6893-2012-515d-a90b-c5881d57d1aa-2755e5435ffd3904.webp",
+    "signature": "Spots the keeper off his line and has the left foot to punish it."
+  },
+  {
+    "id": "980ab4eb-819b-503c-a34c-7d5f07248692",
+    "source_id": "P-00549",
+    "name": "Robert Lewandowski",
+    "nationality": "Poland",
+    "position": "FW",
+    "team": "Poland",
+    "years": [
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/980ab4eb-819b-503c-a34c-7d5f07248692-c38ee0f20bdb1bf0.webp",
+    "signature": "Pins the centre-back and turns a tight touch into a finish."
+  },
+  {
+    "id": "830e20d7-9bc6-5776-b381-be4f1cfd48bb",
+    "source_id": "P-80105",
+    "name": "Zlatan Ibrahimović",
+    "nationality": "Sweden",
+    "position": "FW",
+    "team": "Sweden",
+    "years": [
+      2002,
+      2006
+    ],
+    "detail": "Men’s World Cup squads · 2002, 2006",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/830e20d7-9bc6-5776-b381-be4f1cfd48bb-25559386cf21c8bc.webp",
+    "signature": "Reaches the high ball with an acrobatic finish few would attempt."
+  },
+  {
+    "id": "74c28e71-ff45-570e-842e-c4dd377b3a8a",
+    "source_id": "P-64077",
+    "name": "Kylian Mbappé",
+    "nationality": "France",
+    "position": "FW",
+    "team": "France",
+    "years": [
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": true,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/74c28e71-ff45-570e-842e-c4dd377b3a8a-3c37166babf57eea.webp",
+    "signature": "Pushes his first touch into space and races the defence to it."
+  },
+  {
+    "id": "bf75f51d-0eb8-5dae-9767-a8c32d226b2d",
+    "source_id": "P-58924",
+    "name": "Harry Kane",
+    "nationality": "England",
+    "position": "FW",
+    "team": "England",
+    "years": [
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/bf75f51d-0eb8-5dae-9767-a8c32d226b2d-2a305292a3818acd.webp",
+    "signature": "Drops toward midfield and releases the runner first time."
+  },
+  {
+    "id": "a0d18b4c-97ee-571e-a07b-41d9dcc742f5",
+    "source_id": "P-90908",
+    "name": "Antoine Griezmann",
+    "nationality": "France",
+    "position": "FW",
+    "team": "France",
+    "years": [
+      2014,
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2014, 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/a0d18b4c-97ee-571e-a07b-41d9dcc742f5-1085b979bc0a8440.webp",
+    "signature": "Finds the pocket behind midfield and arrives late in the box."
+  },
+  {
+    "id": "f9ef4904-5c34-58e4-8503-8b2843dcb80b",
+    "source_id": "P-35408",
+    "name": "Karim Benzema",
+    "nationality": "France",
+    "position": "FW",
+    "team": "France",
+    "years": [
+      2014,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2014, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/f9ef4904-5c34-58e4-8503-8b2843dcb80b-262bec78d04d25e4.webp",
+    "signature": "Links play with his back to goal and finds the finishing position."
+  },
+  {
+    "id": "fcf197ce-47b0-55f8-80d0-ca0b0ba1b87c",
+    "source_id": "P-56029",
+    "name": "Virgil van Dijk",
+    "nationality": "Netherlands",
+    "position": "DF",
+    "team": "Netherlands",
+    "years": [
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/fcf197ce-47b0-55f8-80d0-ca0b0ba1b87c-d2a97650c5618adc.webp",
+    "signature": "Holds his ground and makes the runner hesitate in a one-on-one."
+  },
+  {
+    "id": "99d786f4-2e9d-54ef-8446-4555a8a59e70",
+    "source_id": "P-92812",
+    "name": "Vinícius Júnior",
+    "nationality": "Brazil",
+    "position": "FW",
+    "team": "Brazil",
+    "years": [
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/99d786f4-2e9d-54ef-8446-4555a8a59e70-aabb945f5570dab0.webp",
+    "signature": "Stands up the full-back before accelerating down the left."
+  },
+  {
+    "id": "236c986a-8437-511a-b7ae-2446281ed06c",
+    "source_id": "P-15674",
+    "name": "Jude Bellingham",
+    "nationality": "England",
+    "position": "MF",
+    "team": "England",
+    "years": [
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/236c986a-8437-511a-b7ae-2446281ed06c-5f86de53e6331089.webp",
+    "signature": "Carries through midfield and keeps running into the box."
+  },
+  {
+    "id": "6449f985-62e4-53d1-a566-e9f1ca48bf6e",
+    "source_id": "P-76842",
+    "name": "Bukayo Saka",
+    "nationality": "England",
+    "position": "FW",
+    "team": "England",
+    "years": [
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/6449f985-62e4-53d1-a566-e9f1ca48bf6e-76a7b128ceb755e1.webp",
+    "signature": "Protects the ball on the right before cutting onto his left."
+  },
+  {
+    "id": "3ff81af4-997c-5516-bd13-31083f4fe552",
+    "source_id": "P-77335",
+    "name": "Son Heung-min",
+    "nationality": "South Korea",
+    "position": "MF",
+    "team": "South Korea",
+    "years": [
+      2014,
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2014, 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/3ff81af4-997c-5516-bd13-31083f4fe552-a2dd8a808181c04d.webp",
+    "signature": "Runs behind the line and can finish with either foot."
+  },
+  {
+    "id": "39303201-d3c0-503b-88ce-8ae85ed715cb",
+    "source_id": "P-45288",
+    "name": "Achraf Hakimi",
+    "nationality": "Morocco",
+    "position": "DF",
+    "team": "Morocco",
+    "years": [
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/39303201-d3c0-503b-88ce-8ae85ed715cb-25a341a6199f32b9.webp",
+    "signature": "Overlaps at speed and keeps going all the way to the far post."
+  },
+  {
+    "id": "f2841640-abd3-567b-8210-ace279f05197",
+    "source_id": "P-44934",
+    "name": "Yaya Touré",
+    "nationality": "Ivory Coast",
+    "position": "MF",
+    "team": "Ivory Coast",
+    "years": [
+      2006,
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/f2841640-abd3-567b-8210-ace279f05197-1e13ca03b9744f7f.webp",
+    "signature": "Powers through midfield with the ball close between long strides."
+  },
+  {
+    "id": "462bdf21-f403-5626-a8f0-997d9b6dacb7",
+    "source_id": "P-25724",
+    "name": "Park Ji-sung",
+    "nationality": "South Korea",
+    "position": "MF",
+    "team": "South Korea",
+    "years": [
+      2002,
+      2006,
+      2010
+    ],
+    "detail": "Men’s World Cup squads · 2002, 2006, 2010",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/462bdf21-f403-5626-a8f0-997d9b6dacb7-1f8c4bd2eda49775.webp",
+    "signature": "Tracks the runner and sprints forward to offer the extra pass."
+  },
+  {
+    "id": "76080ccc-8713-581d-8275-5a5f85911655",
+    "source_id": "P-81392",
+    "name": "Keylor Navas",
+    "nationality": "Costa Rica",
+    "position": "GK",
+    "team": "Costa Rica",
+    "years": [
+      2014,
+      2018,
+      2022
+    ],
+    "detail": "Men’s World Cup squads · 2014, 2018, 2022",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/76080ccc-8713-581d-8275-5a5f85911655-8b85577a0c90558f.webp",
+    "signature": "Springs off his line to meet a shot at close range."
+  },
+  {
+    "id": "f173860d-6986-5cea-b50e-96b100ae3c6c",
+    "source_id": "P-44926",
+    "name": "Tim Cahill",
+    "nationality": "Australia",
+    "position": "FW",
+    "team": "Australia",
+    "years": [
+      2006,
+      2010,
+      2014,
+      2018
+    ],
+    "detail": "Men’s World Cup squads · 2006, 2010, 2014, 2018",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/f173860d-6986-5cea-b50e-96b100ae3c6c-47809aac75a2bc44.webp",
+    "signature": "Times his leap between centre-backs to attack the cross."
+  },
+  {
+    "id": "06b563bb-4bf9-56e7-8402-bfbe6c36a209",
+    "source_id": "P-89392",
+    "name": "James Rodríguez",
+    "nationality": "Colombia",
+    "position": "MF",
+    "team": "Colombia",
+    "years": [
+      2014,
+      2018
+    ],
+    "detail": "Men’s World Cup squads · 2014, 2018",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/06b563bb-4bf9-56e7-8402-bfbe6c36a209-105aa0fc4bd815ad.webp",
+    "signature": "Takes the dropping ball on his chest and strikes on the turn."
+  },
+  {
+    "id": "31b590f1-bd37-5b00-bde8-b7a740cdd733",
+    "source_id": "P-30014",
+    "name": "Alexis Sánchez",
+    "nationality": "Chile",
+    "position": "FW",
+    "team": "Chile",
+    "years": [
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/31b590f1-bd37-5b00-bde8-b7a740cdd733-15eda767d6bbde14.webp",
+    "signature": "Chases a lost ball and turns the recovery into an attack."
+  },
+  {
+    "id": "368ff0e7-e1a1-5608-bbda-3f9812c5fbae",
+    "source_id": "P-41001",
+    "name": "Arturo Vidal",
+    "nationality": "Chile",
+    "position": "MF",
+    "team": "Chile",
+    "years": [
+      2010,
+      2014
+    ],
+    "detail": "Men’s World Cup squads · 2010, 2014",
+    "source": "https://github.com/jfjelstul/worldcup",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/368ff0e7-e1a1-5608-bbda-3f9812c5fbae-5dd18f7e04e240de.webp",
+    "signature": "Breaks up the move and follows the counter into the box."
+  },
+  {
+    "id": "a350735a-d3c0-50b0-8583-f033e964065c",
+    "source_id": "UEFA-Haaland",
+    "name": "Erling Haaland",
+    "nationality": "Norway",
+    "position": "FW",
+    "team": "Norway",
+    "years": [
+      2023
+    ],
+    "detail": "UEFA Men’s Player of the Year · 2022/23",
+    "source": "https://www.uefa.com/uefachampionsleague/news/0284-18de529caef8-f362cf4716f7-1000--men-s-player-of-the-year-erling-haaland/",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/a350735a-d3c0-50b0-8583-f033e964065c-fd693de498a94712.webp",
+    "signature": "UEFA Men’s Player of the Year · 2022/23"
+  },
+  {
+    "id": "ff9e5204-1418-5557-817a-f0c5b8b9417b",
+    "source_id": "UEFA-Lamine Yamal",
+    "name": "Lamine Yamal",
+    "nationality": "Spain",
+    "position": "FW",
+    "team": "Spain",
+    "years": [
+      2024
+    ],
+    "detail": "EURO 2024 · Young Player of the Tournament",
+    "source": "https://www.uefa.com/uefaeuro/history/news/028f-1b61cc9835db-185592165f27-1000--uefa-euro-2024-at-a-glance/",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/ff9e5204-1418-5557-817a-f0c5b8b9417b-92dd466b6bf4ef2d.webp",
+    "signature": "EURO 2024 · Young Player of the Tournament"
+  },
+  {
+    "id": "e0d5acf7-f78d-51cf-9814-6c71ac2a824d",
+    "source_id": "UEFA-Rodri",
+    "name": "Rodri",
+    "nationality": "Spain",
+    "position": "MF",
+    "team": "Spain",
+    "years": [
+      2024
+    ],
+    "detail": "EURO 2024 · Player of the Tournament",
+    "source": "https://www.uefa.com/uefaeuro/history/news/028f-1b61cc9835db-185592165f27-1000--uefa-euro-2024-at-a-glance/",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/e0d5acf7-f78d-51cf-9814-6c71ac2a824d-84793013aad44729.webp",
+    "signature": "EURO 2024 · Player of the Tournament"
+  },
+  {
+    "id": "7eec832f-6452-5e46-8499-65f7a18735a3",
+    "source_id": "UEFA-Jamal Musiala",
+    "name": "Jamal Musiala",
+    "nationality": "Germany",
+    "position": "MF",
+    "team": "Germany",
+    "years": [
+      2024
+    ],
+    "detail": "EURO 2024 · joint top scorer",
+    "source": "https://www.uefa.com/uefaeuro/history/news/028f-1b61cc9835db-185592165f27-1000--uefa-euro-2024-at-a-glance/",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/7eec832f-6452-5e46-8499-65f7a18735a3-c7d2326127796f9f.webp",
+    "signature": "EURO 2024 · joint top scorer"
+  },
+  {
+    "id": "91b8f8c0-a403-5a5f-981d-246774fe6856",
+    "source_id": "UEFA-Nico Williams",
+    "name": "Nico Williams",
+    "nationality": "Spain",
+    "position": "FW",
+    "team": "Spain",
+    "years": [
+      2024
+    ],
+    "detail": "EURO 2024 · Player of the Final",
+    "source": "https://www.uefa.com/uefaeuro/history/news/028f-1b61cc9835db-185592165f27-1000--uefa-euro-2024-at-a-glance/",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/91b8f8c0-a403-5a5f-981d-246774fe6856-93f0ef6473d22174.webp",
+    "signature": "EURO 2024 · Player of the Final"
+  },
+  {
+    "id": "e39429df-4f16-5e49-9b7a-bec28a9fd39f",
+    "source_id": "UEFA-Dani Olmo",
+    "name": "Dani Olmo",
+    "nationality": "Spain",
+    "position": "MF",
+    "team": "Spain",
+    "years": [
+      2024
+    ],
+    "detail": "EURO 2024 · joint top scorer",
+    "source": "https://www.uefa.com/uefaeuro/history/news/028f-1b61cc9835db-185592165f27-1000--uefa-euro-2024-at-a-glance/",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/e39429df-4f16-5e49-9b7a-bec28a9fd39f-8d3285d28e0eeca8.webp",
+    "signature": "EURO 2024 · joint top scorer"
+  },
+  {
+    "id": "5f7da17a-2aa0-5122-a1ff-84c3de66e307",
+    "source_id": "UEFA-Gianluigi Donnarumma",
+    "name": "Gianluigi Donnarumma",
+    "nationality": "Italy",
+    "position": "GK",
+    "team": "Italy",
+    "years": [
+      2021
+    ],
+    "detail": "EURO 2020 · Player of the Tournament",
+    "source": "https://www.uefa.com/news-media/news/026b-12be976defd3-914f913b0653-1000--uefa-euro-2020-team-of-the-tournament/",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/5f7da17a-2aa0-5122-a1ff-84c3de66e307-e5d8eeb74ea9e3ab.webp",
+    "signature": "EURO 2020 · Player of the Tournament"
+  },
+  {
+    "id": "a8d012b1-630f-5ce2-8c6a-659faff1ab29",
+    "source_id": "UEFA-Pedri",
+    "name": "Pedri",
+    "nationality": "Spain",
+    "position": "MF",
+    "team": "Spain",
+    "years": [
+      2021
+    ],
+    "detail": "EURO 2020 · Young Player of the Tournament",
+    "source": "https://www.uefa.com/news-media/news/026b-12be976defd3-914f913b0653-1000--uefa-euro-2020-team-of-the-tournament/",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/a8d012b1-630f-5ce2-8c6a-659faff1ab29-d73982a9f36e0fa2.webp",
+    "signature": "EURO 2020 · Young Player of the Tournament"
+  },
+  {
+    "id": "2825eb07-faee-5f02-b948-da524299ec0f",
+    "source_id": "UEFA-Vitinha",
+    "name": "Vitinha",
+    "nationality": "Portugal",
+    "position": "MF",
+    "team": "Portugal",
+    "years": [
+      2025
+    ],
+    "detail": "Champions League · 2024/25 Team of the Season",
+    "source": "https://www.uefa.com/uefachampionsleague/news/029a-1de594e11846-742ee836b971-1000--2024-25-champions-league-team-of-the-season/",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/2825eb07-faee-5f02-b948-da524299ec0f-6e3ec9444417b1b7.webp",
+    "signature": "Champions League · 2024/25 Team of the Season"
+  },
+  {
+    "id": "787f4354-2ab6-5df4-8539-13657c380e1d",
+    "source_id": "UEFA-Ousmane Dembélé",
+    "name": "Ousmane Dembélé",
+    "nationality": "France",
+    "position": "FW",
+    "team": "France",
+    "years": [
+      2025
+    ],
+    "detail": "Champions League · 2024/25 Team of the Season",
+    "source": "https://www.uefa.com/uefachampionsleague/news/029a-1de594e11846-742ee836b971-1000--2024-25-champions-league-team-of-the-season/",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/787f4354-2ab6-5df4-8539-13657c380e1d-bb520552fd36b00b.webp",
+    "signature": "Champions League · 2024/25 Team of the Season"
+  },
+  {
+    "id": "34daabe1-6a68-5a14-8353-b32ed89df5a9",
+    "source_id": "UEFA-Désiré Doué",
+    "name": "Désiré Doué",
+    "nationality": "France",
+    "position": "FW",
+    "team": "France",
+    "years": [
+      2025
+    ],
+    "detail": "Champions League · 2024/25 Team of the Season",
+    "source": "https://www.uefa.com/uefachampionsleague/news/029a-1de594e11846-742ee836b971-1000--2024-25-champions-league-team-of-the-season/",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/34daabe1-6a68-5a14-8353-b32ed89df5a9-99ffb7bb8d5e1116.webp",
+    "signature": "Champions League · 2024/25 Team of the Season"
+  },
+  {
+    "id": "30d76f87-1b59-593e-95bc-fce78543acff",
+    "source_id": "UEFA-Declan Rice",
+    "name": "Declan Rice",
+    "nationality": "England",
+    "position": "MF",
+    "team": "England",
+    "years": [
+      2025
+    ],
+    "detail": "Champions League · 2024/25 Team of the Season",
+    "source": "https://www.uefa.com/uefachampionsleague/news/029a-1de594e11846-742ee836b971-1000--2024-25-champions-league-team-of-the-season/",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/30d76f87-1b59-593e-95bc-fce78543acff-012d602ee4462260.webp",
+    "signature": "Champions League · 2024/25 Team of the Season"
+  },
+  {
+    "id": "922bdfb1-501f-5af1-a24c-711649473ce1",
+    "source_id": "UEFA-Raphinha",
+    "name": "Raphinha",
+    "nationality": "Brazil",
+    "position": "FW",
+    "team": "Brazil",
+    "years": [
+      2025
+    ],
+    "detail": "Champions League · 2024/25 Team of the Season",
+    "source": "https://www.uefa.com/uefachampionsleague/news/029a-1de594e11846-742ee836b971-1000--2024-25-champions-league-team-of-the-season/",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/922bdfb1-501f-5af1-a24c-711649473ce1-f2138898ae7db33a.webp",
+    "signature": "Champions League · 2024/25 Team of the Season"
+  },
+  {
+    "id": "42a824a0-38c4-552a-8a6b-20f604e4fa0c",
+    "source_id": "UEFA-Nuno Mendes",
+    "name": "Nuno Mendes",
+    "nationality": "Portugal",
+    "position": "DF",
+    "team": "Portugal",
+    "years": [
+      2025
+    ],
+    "detail": "Champions League · 2024/25 Team of the Season",
+    "source": "https://www.uefa.com/uefachampionsleague/news/029a-1de594e11846-742ee836b971-1000--2024-25-champions-league-team-of-the-season/",
+    "is_legend": false,
+    "image_url": "https://yznmxcruefztvenrlxzz.supabase.co/storage/v1/object/public/player-photos/42a824a0-38c4-552a-8a6b-20f604e4fa0c-f9f99b6cec231943.webp",
+    "signature": "Champions League · 2024/25 Team of the Season"
+  }
+]

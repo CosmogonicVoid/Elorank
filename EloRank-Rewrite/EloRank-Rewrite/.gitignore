@@ -1,0 +1,7 @@
+.env*
+!.env.example
+node_modules/
+.next/
+.elorank-local/
+ui-backup-*/
+ui-before-restore-*/
